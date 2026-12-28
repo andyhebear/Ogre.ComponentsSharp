@@ -1,0 +1,1297 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly MOIS, Version=1.1.*, Culture=固定语言(固定国家/地区): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Struct MOIS.Pair`2[Type1,Type2]: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, Serializable, BeforeFieldInit
+  Type parameter: Type1
+  Type parameter: Type2
+  :System.ValueType
+    Void .ctor(Type1, Type2): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Type1 first : Public
+    Type2 second : Public
+Class MOIS.Effect: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(EForce, EType): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Properties:
+    Int16 NumAxes 'get set' : 
+    MOIS.ForceEffect ForceEffect 'get ' : 
+    Int32 _handle 'get set' : 
+    UInt32 replay_delay 'get set' : 
+    UInt32 replay_length 'get set' : 
+    UInt32 trigger_interval 'get set' : 
+    Int16 trigger_button 'get set' : 
+    EDirection direction 'get set' : 
+    EType type 'get ' : 
+    EForce force 'get ' : 
+    UInt32 OIS_INFINITE 'get ' : 
+  Methods:
+    get_OIS_INFINITE(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_force(): PrivateScope, Public, HideBySig, SpecialName
+    get_type(): PrivateScope, Public, HideBySig, SpecialName
+    get_direction(): PrivateScope, Public, HideBySig, SpecialName
+    set_direction(EDirection): PrivateScope, Public, HideBySig, SpecialName
+    get_trigger_button(): PrivateScope, Public, HideBySig, SpecialName
+    set_trigger_button(Int16): PrivateScope, Public, HideBySig, SpecialName
+    get_trigger_interval(): PrivateScope, Public, HideBySig, SpecialName
+    set_trigger_interval(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    get_replay_length(): PrivateScope, Public, HideBySig, SpecialName
+    set_replay_length(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    get_replay_delay(): PrivateScope, Public, HideBySig, SpecialName
+    set_replay_delay(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    get__handle(): PrivateScope, Public, HideBySig, SpecialName
+    set__handle(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_ForceEffect(): PrivateScope, Public, HideBySig, SpecialName
+    get_NumAxes(): PrivateScope, Public, HideBySig, SpecialName
+    set_NumAxes(Int16): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(Effect* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Effect*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Effect): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Effect): PrivateScope, Public, Static, HideBySig, SpecialName
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Struct MOIS.Effect+EForce: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    EForce UnknownForce = 0 : Public, Static, Literal, HasDefault
+    EForce ConstantForce = 1 : Public, Static, Literal, HasDefault
+    EForce RampForce = 2 : Public, Static, Literal, HasDefault
+    EForce PeriodicForce = 3 : Public, Static, Literal, HasDefault
+    EForce ConditionalForce = 4 : Public, Static, Literal, HasDefault
+    EForce CustomForce = 5 : Public, Static, Literal, HasDefault
+Struct MOIS.Effect+EType: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    EType Unknown = 0 : Public, Static, Literal, HasDefault
+    EType Constant = 1 : Public, Static, Literal, HasDefault
+    EType Ramp = 2 : Public, Static, Literal, HasDefault
+    EType Square = 3 : Public, Static, Literal, HasDefault
+    EType Triangle = 4 : Public, Static, Literal, HasDefault
+    EType Sine = 5 : Public, Static, Literal, HasDefault
+    EType SawToothUp = 6 : Public, Static, Literal, HasDefault
+    EType SawToothDown = 7 : Public, Static, Literal, HasDefault
+    EType Friction = 8 : Public, Static, Literal, HasDefault
+    EType Damper = 9 : Public, Static, Literal, HasDefault
+    EType Inertia = 10 : Public, Static, Literal, HasDefault
+    EType Spring = 11 : Public, Static, Literal, HasDefault
+    EType Custom = 12 : Public, Static, Literal, HasDefault
+Struct MOIS.Effect+EDirection: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    EDirection NorthWest = 0 : Public, Static, Literal, HasDefault
+    EDirection North = 1 : Public, Static, Literal, HasDefault
+    EDirection NorthEast = 2 : Public, Static, Literal, HasDefault
+    EDirection East = 3 : Public, Static, Literal, HasDefault
+    EDirection SouthEast = 4 : Public, Static, Literal, HasDefault
+    EDirection South = 5 : Public, Static, Literal, HasDefault
+    EDirection SouthWest = 6 : Public, Static, Literal, HasDefault
+    EDirection West = 7 : Public, Static, Literal, HasDefault
+Class MOIS.ForceEffect: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Methods:
+    op_Implicit(ForceEffect* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ForceEffect*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ForceEffect): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ForceEffect): PrivateScope, Public, Static, HideBySig, SpecialName
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.Envelope: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.ForceEffect
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Boolean IsUsed 'get ' : 
+    UInt16 fadeLevel 'get set' : 
+    UInt16 fadeLength 'get set' : 
+    UInt16 attackLevel 'get set' : 
+    UInt16 attackLength 'get set' : 
+  Methods:
+    get_attackLength(): PrivateScope, Public, HideBySig, SpecialName
+    set_attackLength(UInt16): PrivateScope, Public, HideBySig, SpecialName
+    get_attackLevel(): PrivateScope, Public, HideBySig, SpecialName
+    set_attackLevel(UInt16): PrivateScope, Public, HideBySig, SpecialName
+    get_fadeLength(): PrivateScope, Public, HideBySig, SpecialName
+    set_fadeLength(UInt16): PrivateScope, Public, HideBySig, SpecialName
+    get_fadeLevel(): PrivateScope, Public, HideBySig, SpecialName
+    set_fadeLevel(UInt16): PrivateScope, Public, HideBySig, SpecialName
+    get_IsUsed(): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(Envelope* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Envelope*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Envelope): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Envelope): PrivateScope, Public, Static, HideBySig, SpecialName
+Class MOIS.ConstantEffect: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.ForceEffect
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Int16 level 'get set' : 
+    MOIS.Envelope envelope 'get set' : 
+  Methods:
+    get_envelope(): PrivateScope, Public, HideBySig, SpecialName
+    set_envelope(Envelope): PrivateScope, Public, HideBySig, SpecialName
+    get_level(): PrivateScope, Public, HideBySig, SpecialName
+    set_level(Int16): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(ConstantEffect* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ConstantEffect*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ConstantEffect): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ConstantEffect): PrivateScope, Public, Static, HideBySig, SpecialName
+Class MOIS.RampEffect: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.ForceEffect
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Int16 endLevel 'get set' : 
+    Int16 startLevel 'get set' : 
+    MOIS.Envelope envelope 'get set' : 
+  Methods:
+    get_envelope(): PrivateScope, Public, HideBySig, SpecialName
+    set_envelope(Envelope): PrivateScope, Public, HideBySig, SpecialName
+    get_startLevel(): PrivateScope, Public, HideBySig, SpecialName
+    set_startLevel(Int16): PrivateScope, Public, HideBySig, SpecialName
+    get_endLevel(): PrivateScope, Public, HideBySig, SpecialName
+    set_endLevel(Int16): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(RampEffect* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(RampEffect*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(RampEffect): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(RampEffect): PrivateScope, Public, Static, HideBySig, SpecialName
+Class MOIS.PeriodicEffect: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.ForceEffect
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt32 period 'get set' : 
+    UInt16 phase 'get set' : 
+    Int16 offset 'get set' : 
+    UInt16 magnitude 'get set' : 
+    MOIS.Envelope envelope 'get set' : 
+  Methods:
+    get_envelope(): PrivateScope, Public, HideBySig, SpecialName
+    set_envelope(Envelope): PrivateScope, Public, HideBySig, SpecialName
+    get_magnitude(): PrivateScope, Public, HideBySig, SpecialName
+    set_magnitude(UInt16): PrivateScope, Public, HideBySig, SpecialName
+    get_offset(): PrivateScope, Public, HideBySig, SpecialName
+    set_offset(Int16): PrivateScope, Public, HideBySig, SpecialName
+    get_phase(): PrivateScope, Public, HideBySig, SpecialName
+    set_phase(UInt16): PrivateScope, Public, HideBySig, SpecialName
+    get_period(): PrivateScope, Public, HideBySig, SpecialName
+    set_period(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(PeriodicEffect* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(PeriodicEffect*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(PeriodicEffect): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(PeriodicEffect): PrivateScope, Public, Static, HideBySig, SpecialName
+Class MOIS.ConditionalEffect: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.ForceEffect
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Int16 center 'get set' : 
+    UInt16 deadband 'get set' : 
+    UInt16 leftSaturation 'get set' : 
+    UInt16 rightSaturation 'get set' : 
+    Int16 leftCoeff 'get set' : 
+    Int16 rightCoeff 'get set' : 
+  Methods:
+    get_rightCoeff(): PrivateScope, Public, HideBySig, SpecialName
+    set_rightCoeff(Int16): PrivateScope, Public, HideBySig, SpecialName
+    get_leftCoeff(): PrivateScope, Public, HideBySig, SpecialName
+    set_leftCoeff(Int16): PrivateScope, Public, HideBySig, SpecialName
+    get_rightSaturation(): PrivateScope, Public, HideBySig, SpecialName
+    set_rightSaturation(UInt16): PrivateScope, Public, HideBySig, SpecialName
+    get_leftSaturation(): PrivateScope, Public, HideBySig, SpecialName
+    set_leftSaturation(UInt16): PrivateScope, Public, HideBySig, SpecialName
+    get_deadband(): PrivateScope, Public, HideBySig, SpecialName
+    set_deadband(UInt16): PrivateScope, Public, HideBySig, SpecialName
+    get_center(): PrivateScope, Public, HideBySig, SpecialName
+    set_center(Int16): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(ConditionalEffect* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ConditionalEffect*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ConditionalEffect): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ConditionalEffect): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct OIS.Effect: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.Effect+EForce: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+Struct OIS.Effect+EType: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+Struct OIS.Effect+EDirection: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+Struct OIS.ForceEffect: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.Envelope: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.ConstantEffect: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.RampEffect: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.PeriodicEffect: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.ConditionalEffect: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Class MOIS.EventArg: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  Interfaces:
+    System.IDisposable
+  Properties:
+    MOIS.OISObject device 'get ' : 
+  Methods:
+    get_device(): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(EventArg* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(EventArg*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(EventArg): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(EventArg): PrivateScope, Public, Static, HideBySig, SpecialName
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Struct MOIS.Axis_NativePtr: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Properties:
+    Boolean IsNull 'get ' : 
+    IntPtr NativePtr 'get ' : 
+    Boolean absOnly 'get set' : 
+    Int32 rel  'get set' : 
+    Int32 abs  'get set' : 
+  Methods:
+    get_abs(): PrivateScope, Public, HideBySig, SpecialName
+    set_abs(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_rel(): PrivateScope, Public, HideBySig, SpecialName
+    set_rel(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_absOnly(): PrivateScope, Public, HideBySig, SpecialName
+    set_absOnly(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    Clear(): PrivateScope, Public, HideBySig
+    op_Implicit(Axis_NativePtr): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Axis_NativePtr): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Axis*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Axis* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_NativePtr(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsNull(): PrivateScope, Public, HideBySig, SpecialName
+Struct MOIS.Vector3: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    Single x : Public
+    Single y : Public
+    Single z : Public
+  Methods:
+    op_Implicit(Vector3* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Vector3*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Vector3* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+Class MOIS.ParamList: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.Collections.Generic.IEnumerable`1[System.Collections.Generic.KeyValuePair`2[System.String,System.String]]
+    System.Collections.IEnumerable
+    System.IDisposable
+  Properties:
+    Int32 Count 'get ' : 
+    Boolean IsEmpty 'get ' : 
+    MOIS.Const_ParamList ReadOnlyInstance 'get ' : 
+  Methods:
+    get_ReadOnlyInstance(): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(ParamList): PrivateScope, Public, Static, HideBySig, SpecialName
+    GetEnumerator(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Begin(): PrivateScope, Public, HideBySig
+    End(): PrivateScope, Public, HideBySig
+    Clear(): PrivateScope, Public, HideBySig
+    get_IsEmpty(): PrivateScope, Public, HideBySig, SpecialName
+    Erase(String): PrivateScope, Public, HideBySig
+    Erase(Iterator, Iterator): PrivateScope, Public, HideBySig
+    Erase(Iterator): PrivateScope, Public, HideBySig
+    Insert(Iterator, String, String): PrivateScope, Public, HideBySig
+    Insert(String, String): PrivateScope, Public, HideBySig
+    get_Count(): PrivateScope, Public, HideBySig, SpecialName
+    ContainsKey(String): PrivateScope, Public, HideBySig
+    Find(String): PrivateScope, Public, HideBySig
+    LowerBound(String): PrivateScope, Public, HideBySig
+    UpperBound(String): PrivateScope, Public, HideBySig
+    CountValues(String): PrivateScope, Public, HideBySig
+    EqualRange(String): PrivateScope, Public, HideBySig
+    GetValues(String): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.ParamList+Enumerator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.Collections.Generic.IEnumerator`1[System.Collections.Generic.KeyValuePair`2[System.String,System.String]]
+    System.IDisposable
+    System.Collections.IEnumerator
+  Properties:
+    System.Collections.Generic.KeyValuePair`2[System.String,System.String] Current 'get ' : 
+  Methods:
+    MoveNext(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    get_Current(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, SpecialName
+    Reset(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.ParamList+Iterator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.IDisposable
+  Properties:
+    System.String Value 'get set' : 
+    System.String Key 'get ' : 
+  Methods:
+    get_Key(): PrivateScope, Public, HideBySig, SpecialName
+    get_Value(): PrivateScope, Public, HideBySig, SpecialName
+    set_Value(String): PrivateScope, Public, HideBySig, SpecialName
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    op_Equality(Iterator, Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Inequality(Iterator, Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Increment(Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Decrement(Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    MoveNext(): PrivateScope, Public, HideBySig
+    MovePrevious(): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.Const_ParamList: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  Interfaces:
+    System.Collections.Generic.IEnumerable`1[System.Collections.Generic.KeyValuePair`2[System.String,System.String]]
+    System.Collections.IEnumerable
+  Properties:
+    Int32 Count 'get ' : 
+    Boolean IsEmpty 'get ' : 
+  Methods:
+    GetEnumerator(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Begin(): PrivateScope, Public, HideBySig
+    End(): PrivateScope, Public, HideBySig
+    get_IsEmpty(): PrivateScope, Public, HideBySig, SpecialName
+    get_Count(): PrivateScope, Public, HideBySig, SpecialName
+    ContainsKey(String): PrivateScope, Public, HideBySig
+    Find(String): PrivateScope, Public, HideBySig
+    LowerBound(String): PrivateScope, Public, HideBySig
+    UpperBound(String): PrivateScope, Public, HideBySig
+    CountValues(String): PrivateScope, Public, HideBySig
+    EqualRange(String): PrivateScope, Public, HideBySig
+    GetValues(String): PrivateScope, Public, HideBySig
+Class MOIS.Const_ParamList+Enumerator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.Collections.Generic.IEnumerator`1[System.Collections.Generic.KeyValuePair`2[System.String,System.String]]
+    System.IDisposable
+    System.Collections.IEnumerator
+  Properties:
+    System.Collections.Generic.KeyValuePair`2[System.String,System.String] Current 'get ' : 
+  Methods:
+    MoveNext(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    get_Current(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, SpecialName
+    Reset(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.Const_ParamList+ConstIterator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.IDisposable
+  Properties:
+    System.String Value 'get ' : 
+    System.String Key 'get ' : 
+  Methods:
+    get_Key(): PrivateScope, Public, HideBySig, SpecialName
+    get_Value(): PrivateScope, Public, HideBySig, SpecialName
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    op_Equality(ConstIterator, ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Inequality(ConstIterator, ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Increment(ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Decrement(ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    MoveNext(): PrivateScope, Public, HideBySig
+    MovePrevious(): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.DeviceList: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.Collections.Generic.IEnumerable`1[System.Collections.Generic.KeyValuePair`2[MOIS.Type,System.String]]
+    System.Collections.IEnumerable
+    System.IDisposable
+  Properties:
+    Int32 Count 'get ' : 
+    Boolean IsEmpty 'get ' : 
+    MOIS.Const_DeviceList ReadOnlyInstance 'get ' : 
+  Methods:
+    get_ReadOnlyInstance(): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(DeviceList): PrivateScope, Public, Static, HideBySig, SpecialName
+    GetEnumerator(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Begin(): PrivateScope, Public, HideBySig
+    End(): PrivateScope, Public, HideBySig
+    Clear(): PrivateScope, Public, HideBySig
+    get_IsEmpty(): PrivateScope, Public, HideBySig, SpecialName
+    Erase(Type): PrivateScope, Public, HideBySig
+    Erase(Iterator, Iterator): PrivateScope, Public, HideBySig
+    Erase(Iterator): PrivateScope, Public, HideBySig
+    Insert(Iterator, Type, String): PrivateScope, Public, HideBySig
+    Insert(Type, String): PrivateScope, Public, HideBySig
+    get_Count(): PrivateScope, Public, HideBySig, SpecialName
+    ContainsKey(Type): PrivateScope, Public, HideBySig
+    Find(Type): PrivateScope, Public, HideBySig
+    LowerBound(Type): PrivateScope, Public, HideBySig
+    UpperBound(Type): PrivateScope, Public, HideBySig
+    CountValues(Type): PrivateScope, Public, HideBySig
+    EqualRange(Type): PrivateScope, Public, HideBySig
+    GetValues(Type): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.DeviceList+Enumerator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.Collections.Generic.IEnumerator`1[System.Collections.Generic.KeyValuePair`2[MOIS.Type,System.String]]
+    System.IDisposable
+    System.Collections.IEnumerator
+  Properties:
+    System.Collections.Generic.KeyValuePair`2[MOIS.Type,System.String] Current 'get ' : 
+  Methods:
+    MoveNext(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    get_Current(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, SpecialName
+    Reset(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.DeviceList+Iterator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.IDisposable
+  Properties:
+    System.String Value 'get set' : 
+    MOIS.Type Key 'get ' : 
+  Methods:
+    get_Key(): PrivateScope, Public, HideBySig, SpecialName
+    get_Value(): PrivateScope, Public, HideBySig, SpecialName
+    set_Value(String): PrivateScope, Public, HideBySig, SpecialName
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    op_Equality(Iterator, Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Inequality(Iterator, Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Increment(Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Decrement(Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    MoveNext(): PrivateScope, Public, HideBySig
+    MovePrevious(): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.Const_DeviceList: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  Interfaces:
+    System.Collections.Generic.IEnumerable`1[System.Collections.Generic.KeyValuePair`2[MOIS.Type,System.String]]
+    System.Collections.IEnumerable
+  Properties:
+    Int32 Count 'get ' : 
+    Boolean IsEmpty 'get ' : 
+  Methods:
+    GetEnumerator(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Begin(): PrivateScope, Public, HideBySig
+    End(): PrivateScope, Public, HideBySig
+    get_IsEmpty(): PrivateScope, Public, HideBySig, SpecialName
+    get_Count(): PrivateScope, Public, HideBySig, SpecialName
+    ContainsKey(Type): PrivateScope, Public, HideBySig
+    Find(Type): PrivateScope, Public, HideBySig
+    LowerBound(Type): PrivateScope, Public, HideBySig
+    UpperBound(Type): PrivateScope, Public, HideBySig
+    CountValues(Type): PrivateScope, Public, HideBySig
+    EqualRange(Type): PrivateScope, Public, HideBySig
+    GetValues(Type): PrivateScope, Public, HideBySig
+Class MOIS.Const_DeviceList+Enumerator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.Collections.Generic.IEnumerator`1[System.Collections.Generic.KeyValuePair`2[MOIS.Type,System.String]]
+    System.IDisposable
+    System.Collections.IEnumerator
+  Properties:
+    System.Collections.Generic.KeyValuePair`2[MOIS.Type,System.String] Current 'get ' : 
+  Methods:
+    MoveNext(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    get_Current(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, SpecialName
+    Reset(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.Const_DeviceList+ConstIterator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.IDisposable
+  Properties:
+    System.String Value 'get ' : 
+    MOIS.Type Key 'get ' : 
+  Methods:
+    get_Key(): PrivateScope, Public, HideBySig, SpecialName
+    get_Value(): PrivateScope, Public, HideBySig, SpecialName
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    op_Equality(ConstIterator, ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Inequality(ConstIterator, ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Increment(ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Decrement(ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    MoveNext(): PrivateScope, Public, HideBySig
+    MovePrevious(): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.Interface: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  Interfaces:
+    System.IDisposable
+  Methods:
+    op_Implicit(Interface* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Interface*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Interface): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Interface): PrivateScope, Public, Static, HideBySig, SpecialName
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Struct MOIS.Interface+IType: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    IType ForceFeedback = 0 : Public, Static, Literal, HasDefault
+    IType Reserved = 1 : Public, Static, Literal, HasDefault
+Class MOIS.OISObject: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  Interfaces:
+    System.IDisposable
+  Properties:
+    Int32 ID   'get ' : 
+    MOIS.InputManager Creator 'get ' : 
+  Methods:
+    get_Creator(): PrivateScope, Public, HideBySig, SpecialName
+    get_ID(): PrivateScope, Public, HideBySig, SpecialName
+    Type(): PrivateScope, Public, HideBySig
+    Vendor(): PrivateScope, Public, HideBySig
+    Buffered(): PrivateScope, Public, HideBySig
+    SetBuffered(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    Capture(): PrivateScope, Public, HideBySig
+    QueryInterface(IType): PrivateScope, Public, HideBySig
+    _initialize(): PrivateScope, Public, HideBySig
+    op_Implicit(Object* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Object*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(OISObject): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(OISObject): PrivateScope, Public, Static, HideBySig, SpecialName
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Struct MOIS.JoyStickState_NativePtr: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Properties:
+    Boolean IsNull 'get ' : 
+    IntPtr NativePtr 'get ' : 
+    MOIS.Slider_NativePtr mSliders [Int32] 'get set' : 
+    MOIS.Pov_NativePtr mPOV [Int32] 'get set' : 
+    Int32 VectorCount 'get ' : 
+    Int32 AxisCount 'get ' : 
+    Int32 ButtonCount 'get ' : 
+  Methods:
+    GetButton(Int32): PrivateScope, Public, HideBySig
+    GetAxis(Int32): PrivateScope, Public, HideBySig
+    GetVector(Int32): PrivateScope, Public, HideBySig
+    get_ButtonCount(): PrivateScope, Public, HideBySig, SpecialName
+    get_AxisCount(): PrivateScope, Public, HideBySig, SpecialName
+    get_VectorCount(): PrivateScope, Public, HideBySig, SpecialName
+    get_mPOV(Int32): PrivateScope, Public, HideBySig, SpecialName
+    set_mPOV(Int32, Pov_NativePtr): PrivateScope, Public, HideBySig, SpecialName
+    get_mSliders(Int32): PrivateScope, Public, HideBySig, SpecialName
+    set_mSliders(Int32, Slider_NativePtr): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(JoyStickState_NativePtr): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(JoyStickState_NativePtr): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(JoyStickState*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(JoyStickState* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_NativePtr(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsNull(): PrivateScope, Public, HideBySig, SpecialName
+Struct MOIS.Slider_NativePtr: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Properties:
+    Boolean IsNull 'get ' : 
+    IntPtr NativePtr 'get ' : 
+    Int32 abY  'get set' : 
+    Int32 abX  'get set' : 
+  Methods:
+    get_abX(): PrivateScope, Public, HideBySig, SpecialName
+    set_abX(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_abY(): PrivateScope, Public, HideBySig, SpecialName
+    set_abY(Int32): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(Slider_NativePtr): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Slider_NativePtr): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Slider*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Slider* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_NativePtr(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsNull(): PrivateScope, Public, HideBySig, SpecialName
+Struct MOIS.Pov_NativePtr: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Properties:
+    Boolean IsNull 'get ' : 
+    IntPtr NativePtr 'get ' : 
+    Int32 direction 'get set' : 
+    Int32 SouthWest 'get ' : 
+    Int32 NorthWest 'get ' : 
+    Int32 SouthEast 'get ' : 
+    Int32 NorthEast 'get ' : 
+    Int32 West 'get ' : 
+    Int32 East 'get ' : 
+    Int32 South 'get ' : 
+    Int32 North 'get ' : 
+    Int32 Centered 'get ' : 
+  Methods:
+    get_Centered(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_North(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_South(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_East(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_West(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_NorthEast(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_SouthEast(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_NorthWest(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_SouthWest(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_direction(): PrivateScope, Public, HideBySig, SpecialName
+    set_direction(Int32): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(Pov_NativePtr): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Pov_NativePtr): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Pov*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Pov* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_NativePtr(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsNull(): PrivateScope, Public, HideBySig, SpecialName
+Class MOIS.JoyStickEvent: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.EventArg
+  Properties:
+    MOIS.JoyStickState_NativePtr state 'get ' : 
+  Methods:
+    get_state(): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(JoyStickEvent* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(JoyStickEvent*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(JoyStickEvent): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(JoyStickEvent): PrivateScope, Public, Static, HideBySig, SpecialName
+Class MOIS.JoyStickListener: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+Class MOIS.JoyStickListener+ButtonPressedHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(JoyStickEvent, Int32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(JoyStickEvent, Int32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MOIS.JoyStickListener+ButtonReleasedHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(JoyStickEvent, Int32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(JoyStickEvent, Int32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MOIS.JoyStickListener+AxisMovedHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(JoyStickEvent, Int32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(JoyStickEvent, Int32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MOIS.JoyStickListener+SliderMovedHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(JoyStickEvent, Int32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(JoyStickEvent, Int32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MOIS.JoyStickListener+PovMovedHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(JoyStickEvent, Int32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(JoyStickEvent, Int32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MOIS.JoyStickListener+Vector3MovedHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(JoyStickEvent, Int32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(JoyStickEvent, Int32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MOIS.JoyStick: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.OISObject
+  Interfaces:
+    MOIS.IJoyStickListener_Receiver
+  Properties:
+    Single Vector3Sensitivity 'get set' : 
+    MOIS.JoyStickState_NativePtr JoyStickState 'get ' : 
+    Int32 MAX_AXIS 'get ' : 
+    Int32 MIN_AXIS 'get ' : 
+  Events:
+    Vector3MovedHandler Vector3Moved: SpecialName
+    PovMovedHandler PovMoved: SpecialName
+    SliderMovedHandler SliderMoved: SpecialName
+    AxisMovedHandler AxisMoved: SpecialName
+    ButtonReleasedHandler ButtonReleased: SpecialName
+    ButtonPressedHandler ButtonPressed: SpecialName
+  Methods:
+    add_ButtonPressed(ButtonPressedHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_ButtonPressed(ButtonPressedHandler): PrivateScope, Public, HideBySig, SpecialName
+    add_ButtonReleased(ButtonReleasedHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_ButtonReleased(ButtonReleasedHandler): PrivateScope, Public, HideBySig, SpecialName
+    add_AxisMoved(AxisMovedHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_AxisMoved(AxisMovedHandler): PrivateScope, Public, HideBySig, SpecialName
+    add_SliderMoved(SliderMovedHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_SliderMoved(SliderMovedHandler): PrivateScope, Public, HideBySig, SpecialName
+    add_PovMoved(PovMovedHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_PovMoved(PovMovedHandler): PrivateScope, Public, HideBySig, SpecialName
+    add_Vector3Moved(Vector3MovedHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_Vector3Moved(Vector3MovedHandler): PrivateScope, Public, HideBySig, SpecialName
+    get_MIN_AXIS(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_MAX_AXIS(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_JoyStickState(): PrivateScope, Public, HideBySig, SpecialName
+    get_Vector3Sensitivity(): PrivateScope, Public, HideBySig, SpecialName
+    set_Vector3Sensitivity(Single): PrivateScope, Public, HideBySig, SpecialName
+    GetNumberOfComponents(ComponentType): PrivateScope, Public, HideBySig
+    op_Implicit(JoyStick* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(JoyStick*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(JoyStick): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(JoyStick): PrivateScope, Public, Static, HideBySig, SpecialName
+Class MOIS.KeyEvent: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.EventArg
+  Properties:
+    UInt32 text 'get set' : 
+    MOIS.KeyCode key 'get ' : 
+  Methods:
+    get_key(): PrivateScope, Public, HideBySig, SpecialName
+    get_text(): PrivateScope, Public, HideBySig, SpecialName
+    set_text(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(KeyEvent* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(KeyEvent*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(KeyEvent): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(KeyEvent): PrivateScope, Public, Static, HideBySig, SpecialName
+Class MOIS.KeyListener: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+Class MOIS.KeyListener+KeyPressedHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(KeyEvent): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(KeyEvent, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MOIS.KeyListener+KeyReleasedHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(KeyEvent): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(KeyEvent, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MOIS.Keyboard: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.OISObject
+  Interfaces:
+    MOIS.IKeyListener_Receiver
+  Properties:
+    TextTranslationMode TextTranslation 'get set' : 
+  Events:
+    KeyReleasedHandler KeyReleased: SpecialName
+    KeyPressedHandler KeyPressed: SpecialName
+  Methods:
+    add_KeyPressed(KeyPressedHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_KeyPressed(KeyPressedHandler): PrivateScope, Public, HideBySig, SpecialName
+    add_KeyReleased(KeyReleasedHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_KeyReleased(KeyReleasedHandler): PrivateScope, Public, HideBySig, SpecialName
+    get_TextTranslation(): PrivateScope, Public, HideBySig, SpecialName
+    set_TextTranslation(TextTranslationMode): PrivateScope, Public, HideBySig, SpecialName
+    IsKeyDown(KeyCode): PrivateScope, Public, HideBySig
+    GetAsString(KeyCode): PrivateScope, Public, HideBySig
+    IsModifierDown(Modifier): PrivateScope, Public, HideBySig
+    CopyKeyStates(Byte[]): PrivateScope, Public, HideBySig
+    op_Implicit(Keyboard* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Keyboard*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Keyboard): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Keyboard): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct MOIS.Keyboard+TextTranslationMode: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    TextTranslationMode Off = 0 : Public, Static, Literal, HasDefault
+    TextTranslationMode Unicode = 1 : Public, Static, Literal, HasDefault
+    TextTranslationMode Ascii = 2 : Public, Static, Literal, HasDefault
+Struct MOIS.Keyboard+Modifier: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    Modifier Shift = 1 : Public, Static, Literal, HasDefault
+    Modifier Ctrl = 16 : Public, Static, Literal, HasDefault
+    Modifier Alt = 256 : Public, Static, Literal, HasDefault
+Struct MOIS.MouseState_NativePtr: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Properties:
+    Boolean IsNull 'get ' : 
+    IntPtr NativePtr 'get ' : 
+    Int32 buttons 'get set' : 
+    MOIS.Axis_NativePtr Z 'get set' : 
+    MOIS.Axis_NativePtr Y 'get set' : 
+    MOIS.Axis_NativePtr X 'get set' : 
+    Int32 height 'get set' : 
+    Int32 width 'get set' : 
+  Methods:
+    get_width(): PrivateScope, Public, HideBySig, SpecialName
+    set_width(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_height(): PrivateScope, Public, HideBySig, SpecialName
+    set_height(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_X(): PrivateScope, Public, HideBySig, SpecialName
+    set_X(Axis_NativePtr): PrivateScope, Public, HideBySig, SpecialName
+    get_Y(): PrivateScope, Public, HideBySig, SpecialName
+    set_Y(Axis_NativePtr): PrivateScope, Public, HideBySig, SpecialName
+    get_Z(): PrivateScope, Public, HideBySig, SpecialName
+    set_Z(Axis_NativePtr): PrivateScope, Public, HideBySig, SpecialName
+    get_buttons(): PrivateScope, Public, HideBySig, SpecialName
+    set_buttons(Int32): PrivateScope, Public, HideBySig, SpecialName
+    ButtonDown(MouseButtonID): PrivateScope, Public, HideBySig
+    Clear(): PrivateScope, Public, HideBySig
+    op_Implicit(MouseState_NativePtr): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(MouseState_NativePtr): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(MouseState*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(MouseState* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_NativePtr(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsNull(): PrivateScope, Public, HideBySig, SpecialName
+Class MOIS.MouseEvent: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.EventArg
+  Properties:
+    MOIS.MouseState_NativePtr state 'get ' : 
+  Methods:
+    get_state(): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(MouseEvent* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(MouseEvent*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(MouseEvent): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(MouseEvent): PrivateScope, Public, Static, HideBySig, SpecialName
+Class MOIS.MouseListener: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+Class MOIS.MouseListener+MouseMovedHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(MouseEvent): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(MouseEvent, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MOIS.MouseListener+MousePressedHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(MouseEvent, MouseButtonID): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(MouseEvent, MouseButtonID, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MOIS.MouseListener+MouseReleasedHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(MouseEvent, MouseButtonID): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(MouseEvent, MouseButtonID, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MOIS.Mouse: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.OISObject
+  Interfaces:
+    MOIS.IMouseListener_Receiver
+  Properties:
+    MOIS.MouseState_NativePtr MouseState 'get ' : 
+  Events:
+    MouseReleasedHandler MouseReleased: SpecialName
+    MousePressedHandler MousePressed: SpecialName
+    MouseMovedHandler MouseMoved: SpecialName
+  Methods:
+    add_MouseMoved(MouseMovedHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_MouseMoved(MouseMovedHandler): PrivateScope, Public, HideBySig, SpecialName
+    add_MousePressed(MousePressedHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_MousePressed(MousePressedHandler): PrivateScope, Public, HideBySig, SpecialName
+    add_MouseReleased(MouseReleasedHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_MouseReleased(MouseReleasedHandler): PrivateScope, Public, HideBySig, SpecialName
+    get_MouseState(): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(Mouse* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Mouse*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Mouse): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Mouse): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct OIS.EventArg: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct MOIS.ComponentType: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MOIS.ComponentType OIS_Unknown = 0 : Public, Static, Literal, HasDefault
+    MOIS.ComponentType OIS_Button = 1 : Public, Static, Literal, HasDefault
+    MOIS.ComponentType OIS_Axis = 2 : Public, Static, Literal, HasDefault
+    MOIS.ComponentType OIS_Slider = 3 : Public, Static, Literal, HasDefault
+    MOIS.ComponentType OIS_POV = 4 : Public, Static, Literal, HasDefault
+    MOIS.ComponentType OIS_Vector3 = 5 : Public, Static, Literal, HasDefault
+Struct MOIS.Type: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MOIS.Type OISUnknown = 0 : Public, Static, Literal, HasDefault
+    MOIS.Type OISKeyboard = 1 : Public, Static, Literal, HasDefault
+    MOIS.Type OISMouse = 2 : Public, Static, Literal, HasDefault
+    MOIS.Type OISJoyStick = 3 : Public, Static, Literal, HasDefault
+    MOIS.Type OISTablet = 4 : Public, Static, Literal, HasDefault
+Struct OIS.Axis: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.Vector3: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.Interface: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.Interface+IType: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+Struct OIS.Object: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Abstract, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.JoyStickState: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.Slider: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.Pov: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.JoyStickEvent: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.JoyStick: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Abstract, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct MOIS.KeyCode: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MOIS.KeyCode KC_UNASSIGNED = 0 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_ESCAPE = 1 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_1 = 2 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_2 = 3 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_3 = 4 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_4 = 5 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_5 = 6 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_6 = 7 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_7 = 8 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_8 = 9 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_9 = 10 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_0 = 11 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_MINUS = 12 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_EQUALS = 13 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_BACK = 14 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_TAB = 15 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_Q = 16 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_W = 17 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_E = 18 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_R = 19 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_T = 20 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_Y = 21 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_U = 22 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_I = 23 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_O = 24 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_P = 25 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_LBRACKET = 26 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_RBRACKET = 27 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_RETURN = 28 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_LCONTROL = 29 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_A = 30 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_S = 31 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_D = 32 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F = 33 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_G = 34 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_H = 35 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_J = 36 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_K = 37 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_L = 38 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_SEMICOLON = 39 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_APOSTROPHE = 40 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_GRAVE = 41 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_LSHIFT = 42 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_BACKSLASH = 43 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_Z = 44 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_X = 45 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_C = 46 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_V = 47 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_B = 48 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_N = 49 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_M = 50 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_COMMA = 51 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_PERIOD = 52 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_SLASH = 53 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_RSHIFT = 54 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_MULTIPLY = 55 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_LMENU = 56 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_SPACE = 57 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_CAPITAL = 58 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F1 = 59 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F2 = 60 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F3 = 61 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F4 = 62 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F5 = 63 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F6 = 64 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F7 = 65 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F8 = 66 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F9 = 67 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F10 = 68 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMLOCK = 69 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_SCROLL = 70 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPAD7 = 71 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPAD8 = 72 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPAD9 = 73 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_SUBTRACT = 74 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPAD4 = 75 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPAD5 = 76 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPAD6 = 77 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_ADD = 78 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPAD1 = 79 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPAD2 = 80 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPAD3 = 81 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPAD0 = 82 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_DECIMAL = 83 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_OEM_102 = 86 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F11 = 87 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F12 = 88 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F13 = 100 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F14 = 101 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_F15 = 102 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_KANA = 112 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_ABNT_C1 = 115 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_CONVERT = 121 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NOCONVERT = 123 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_YEN = 125 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_ABNT_C2 = 126 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPADEQUALS = 141 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_PREVTRACK = 144 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_AT = 145 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_COLON = 146 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_UNDERLINE = 147 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_KANJI = 148 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_STOP = 149 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_AX = 150 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_UNLABELED = 151 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NEXTTRACK = 153 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPADENTER = 156 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_RCONTROL = 157 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_MUTE = 160 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_CALCULATOR = 161 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_PLAYPAUSE = 162 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_MEDIASTOP = 164 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_VOLUMEDOWN = 174 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_VOLUMEUP = 176 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_WEBHOME = 178 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_NUMPADCOMMA = 179 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_DIVIDE = 181 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_SYSRQ = 183 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_RMENU = 184 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_PAUSE = 197 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_HOME = 199 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_UP = 200 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_PGUP = 201 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_LEFT = 203 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_RIGHT = 205 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_END = 207 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_DOWN = 208 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_PGDOWN = 209 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_INSERT = 210 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_DELETE = 211 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_LWIN = 219 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_RWIN = 220 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_APPS = 221 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_POWER = 222 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_SLEEP = 223 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_WAKE = 227 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_WEBSEARCH = 229 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_WEBFAVORITES = 230 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_WEBREFRESH = 231 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_WEBSTOP = 232 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_WEBFORWARD = 233 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_WEBBACK = 234 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_MYCOMPUTER = 235 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_MAIL = 236 : Public, Static, Literal, HasDefault
+    MOIS.KeyCode KC_MEDIASELECT = 237 : Public, Static, Literal, HasDefault
+Struct OIS.KeyEvent: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.Keyboard: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Abstract, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.Keyboard+TextTranslationMode: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+Struct OIS.Keyboard+Modifier: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+Struct MOIS.MouseButtonID: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MOIS.MouseButtonID MB_Left = 0 : Public, Static, Literal, HasDefault
+    MOIS.MouseButtonID MB_Right = 1 : Public, Static, Literal, HasDefault
+    MOIS.MouseButtonID MB_Middle = 2 : Public, Static, Literal, HasDefault
+    MOIS.MouseButtonID MB_Button3 = 3 : Public, Static, Literal, HasDefault
+    MOIS.MouseButtonID MB_Button4 = 4 : Public, Static, Literal, HasDefault
+    MOIS.MouseButtonID MB_Button5 = 5 : Public, Static, Literal, HasDefault
+    MOIS.MouseButtonID MB_Button6 = 6 : Public, Static, Literal, HasDefault
+    MOIS.MouseButtonID MB_Button7 = 7 : Public, Static, Literal, HasDefault
+Struct OIS.MouseState: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.MouseEvent: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.Mouse: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Abstract, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.JoyStickListener: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Abstract, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.KeyListener: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Abstract, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.MouseListener: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Abstract, Sealed, BeforeFieldInit
+  :System.ValueType
+Class MOIS.OISException: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  Interfaces:
+    System.IDisposable
+  Properties:
+    MOIS.OISException LastException 'get ' : 
+    System.String eText 'get ' : 
+    System.String eFile 'get ' : 
+    Int32 eLine 'get ' : 
+    MOIS.OIS_ERROR eType 'get ' : 
+  Methods:
+    get_eType(): PrivateScope, Public, HideBySig, SpecialName
+    get_eLine(): PrivateScope, Public, HideBySig, SpecialName
+    get_eFile(): PrivateScope, Public, HideBySig, SpecialName
+    get_eText(): PrivateScope, Public, HideBySig, SpecialName
+    get_LastException(): PrivateScope, Public, Static, HideBySig, SpecialName
+    CopyTo(OISException): PrivateScope, Public, HideBySig
+    What(): PrivateScope, Public, HideBySig
+    ClearLastException(): PrivateScope, Public, Static, HideBySig
+    op_Implicit(Exception* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Exception*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(OISException): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(OISException): PrivateScope, Public, Static, HideBySig, SpecialName
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Struct MOIS.OIS_ERROR: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MOIS.OIS_ERROR E_InputDisconnected = 0 : Public, Static, Literal, HasDefault
+    MOIS.OIS_ERROR E_InputDeviceNonExistant = 1 : Public, Static, Literal, HasDefault
+    MOIS.OIS_ERROR E_InputDeviceNotSupported = 2 : Public, Static, Literal, HasDefault
+    MOIS.OIS_ERROR E_DeviceFull = 3 : Public, Static, Literal, HasDefault
+    MOIS.OIS_ERROR E_NotSupported = 4 : Public, Static, Literal, HasDefault
+    MOIS.OIS_ERROR E_NotImplemented = 5 : Public, Static, Literal, HasDefault
+    MOIS.OIS_ERROR E_Duplicate = 6 : Public, Static, Literal, HasDefault
+    MOIS.OIS_ERROR E_InvalidParam = 7 : Public, Static, Literal, HasDefault
+    MOIS.OIS_ERROR E_General = 8 : Public, Static, Literal, HasDefault
+Struct OIS.Exception: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+Class MOIS.ForceFeedback: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MOIS.Interface
+  Properties:
+    Int16 FFAxesNumber 'get ' : 
+  Methods:
+    get_FFAxesNumber(): PrivateScope, Public, HideBySig, SpecialName
+    SetMasterGain(Single): PrivateScope, Public, HideBySig
+    SetAutoCenterMode(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    Upload(Effect): PrivateScope, Public, HideBySig
+    Modify(Effect): PrivateScope, Public, HideBySig
+    Remove(Effect): PrivateScope, Public, HideBySig
+    GetSupportedEffects(): PrivateScope, Public, HideBySig
+    _addEffectTypes(EForce, EType): PrivateScope, Public, HideBySig
+    op_Implicit(ForceFeedback* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ForceFeedback*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ForceFeedback): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(ForceFeedback): PrivateScope, Public, Static, HideBySig, SpecialName
+Class MOIS.ForceFeedback+SupportedEffectList: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.Collections.Generic.IEnumerable`1[System.Collections.Generic.KeyValuePair`2[MOIS.Effect+EForce,MOIS.Effect+EType]]
+    System.Collections.IEnumerable
+    System.IDisposable
+  Properties:
+    EType Item [EForce] 'get set' : 
+    Int32 Count 'get ' : 
+    Boolean IsEmpty 'get ' : 
+    Const_SupportedEffectList ReadOnlyInstance 'get ' : 
+  Methods:
+    get_ReadOnlyInstance(): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(SupportedEffectList): PrivateScope, Public, Static, HideBySig, SpecialName
+    GetEnumerator(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Begin(): PrivateScope, Public, HideBySig
+    End(): PrivateScope, Public, HideBySig
+    Clear(): PrivateScope, Public, HideBySig
+    get_IsEmpty(): PrivateScope, Public, HideBySig, SpecialName
+    Erase(EForce): PrivateScope, Public, HideBySig
+    Erase(Iterator, Iterator): PrivateScope, Public, HideBySig
+    Erase(Iterator): PrivateScope, Public, HideBySig
+    Insert(Iterator, EForce, EType): PrivateScope, Public, HideBySig
+    Insert(EForce, EType): PrivateScope, Public, HideBySig
+    get_Count(): PrivateScope, Public, HideBySig, SpecialName
+    ContainsKey(EForce): PrivateScope, Public, HideBySig
+    Find(EForce): PrivateScope, Public, HideBySig
+    LowerBound(EForce): PrivateScope, Public, HideBySig
+    UpperBound(EForce): PrivateScope, Public, HideBySig
+    get_Item(EForce): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(EForce, EType): PrivateScope, Public, HideBySig, SpecialName
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.ForceFeedback+SupportedEffectList+Enumerator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.Collections.Generic.IEnumerator`1[System.Collections.Generic.KeyValuePair`2[MOIS.Effect+EForce,MOIS.Effect+EType]]
+    System.IDisposable
+    System.Collections.IEnumerator
+  Properties:
+    System.Collections.Generic.KeyValuePair`2[MOIS.Effect+EForce,MOIS.Effect+EType] Current 'get ' : 
+  Methods:
+    MoveNext(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    get_Current(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, SpecialName
+    Reset(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.ForceFeedback+SupportedEffectList+Iterator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.IDisposable
+  Properties:
+    EType Value 'get set' : 
+    EForce Key 'get ' : 
+  Methods:
+    get_Key(): PrivateScope, Public, HideBySig, SpecialName
+    get_Value(): PrivateScope, Public, HideBySig, SpecialName
+    set_Value(EType): PrivateScope, Public, HideBySig, SpecialName
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    op_Equality(Iterator, Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Inequality(Iterator, Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Increment(Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Decrement(Iterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    MoveNext(): PrivateScope, Public, HideBySig
+    MovePrevious(): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.ForceFeedback+Const_SupportedEffectList: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.Collections.Generic.IEnumerable`1[System.Collections.Generic.KeyValuePair`2[MOIS.Effect+EForce,MOIS.Effect+EType]]
+    System.Collections.IEnumerable
+  Properties:
+    EType Item [EForce] 'get ' : 
+    Int32 Count 'get ' : 
+    Boolean IsEmpty 'get ' : 
+  Methods:
+    GetEnumerator(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Begin(): PrivateScope, Public, HideBySig
+    End(): PrivateScope, Public, HideBySig
+    get_IsEmpty(): PrivateScope, Public, HideBySig, SpecialName
+    get_Count(): PrivateScope, Public, HideBySig, SpecialName
+    ContainsKey(EForce): PrivateScope, Public, HideBySig
+    Find(EForce): PrivateScope, Public, HideBySig
+    LowerBound(EForce): PrivateScope, Public, HideBySig
+    UpperBound(EForce): PrivateScope, Public, HideBySig
+    get_Item(EForce): PrivateScope, Public, HideBySig, SpecialName
+Class MOIS.ForceFeedback+Const_SupportedEffectList+Enumerator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.Collections.Generic.IEnumerator`1[System.Collections.Generic.KeyValuePair`2[MOIS.Effect+EForce,MOIS.Effect+EType]]
+    System.IDisposable
+    System.Collections.IEnumerator
+  Properties:
+    System.Collections.Generic.KeyValuePair`2[MOIS.Effect+EForce,MOIS.Effect+EType] Current 'get ' : 
+  Methods:
+    MoveNext(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    get_Current(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, SpecialName
+    Reset(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MOIS.ForceFeedback+Const_SupportedEffectList+ConstIterator: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+  Interfaces:
+    System.IDisposable
+  Properties:
+    EType Value 'get ' : 
+    EForce Key 'get ' : 
+  Methods:
+    get_Key(): PrivateScope, Public, HideBySig, SpecialName
+    get_Value(): PrivateScope, Public, HideBySig, SpecialName
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    op_Equality(ConstIterator, ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Inequality(ConstIterator, ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Increment(ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Decrement(ConstIterator): PrivateScope, Public, Static, HideBySig, SpecialName
+    MoveNext(): PrivateScope, Public, HideBySig
+    MovePrevious(): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Struct OIS.ForceFeedback: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Abstract, Sealed, BeforeFieldInit
+  :System.ValueType
+Class MOIS.InputManager: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  Interfaces:
+    System.IDisposable
+  Properties:
+    UInt32 VersionNumber 'get ' : 
+    System.String VersionName 'get ' : 
+  Methods:
+    get_VersionName(): PrivateScope, Public, HideBySig, SpecialName
+    get_VersionNumber(): PrivateScope, Public, Static, HideBySig, SpecialName
+    InputSystemName(): PrivateScope, Public, HideBySig
+    GetNumberOfDevices(Type): PrivateScope, Public, HideBySig
+    ListFreeDevices(): PrivateScope, Public, HideBySig
+    CreateInputObject(Type, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    CreateInputObject(Type, Boolean(HasFieldMarshal), String): PrivateScope, Public, HideBySig
+    DestroyInputObject(OISObject): PrivateScope, Public, HideBySig
+    EnableAddOnFactory(AddOnFactories): PrivateScope, Public, HideBySig
+    CreateInputSystem(ParamList): PrivateScope, Public, Static, HideBySig
+    CreateInputSystem(UInt32): PrivateScope, Public, Static, HideBySig
+    DestroyInputSystem(InputManager): PrivateScope, Public, Static, HideBySig
+    op_Implicit(InputManager* IsImplicitlyDereferenced): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(InputManager*): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(InputManager): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(InputManager): PrivateScope, Public, Static, HideBySig, SpecialName
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Struct MOIS.InputManager+AddOnFactories: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    AddOnFactories AddOn_All = 0 : Public, Static, Literal, HasDefault
+    AddOnFactories AddOn_LIRC = 1 : Public, Static, Literal, HasDefault
+    AddOnFactories AddOn_WiiMote = 2 : Public, Static, Literal, HasDefault
+Struct OIS.InputManager: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Abstract, Sealed, BeforeFieldInit
+  :System.ValueType
+Struct OIS.InputManager+AddOnFactories: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
