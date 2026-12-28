@@ -424,3 +424,5 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+Libs/Mogre1.7.4Net4.0/MOIS_ConsoleTest.vshost.exe
+Libs/Mogre1.7.4Net4.0/MOIS_ConsoleTest.vshost.exe.manifest
