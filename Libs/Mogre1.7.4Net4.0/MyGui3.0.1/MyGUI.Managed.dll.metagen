@@ -1,0 +1,1637 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly MyGUI.Managed, Version=0.0.*, Culture=固定语言(固定国家/地区): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Struct MyGUI.Managed.NativePtrHolder: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+    Void .ctor(IntPtr, System.Type): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    IntPtr mPointer : Public
+    System.Type mType : Public
+Struct MyGUI.Managed.Colour: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+    Void .ctor(Int32, Int32, Int32, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 red : Public
+    Int32 green : Public
+    Int32 blue : Public
+    Int32 alpha : Public
+    MyGUI.Managed.Colour Red : Public, Static
+    MyGUI.Managed.Colour Green : Public, Static
+    MyGUI.Managed.Colour Blue : Public, Static
+    MyGUI.Managed.Colour Black : Public, Static
+    MyGUI.Managed.Colour White : Public, Static
+    MyGUI.Managed.Colour Zero : Public, Static
+  Methods:
+    op_Equality(Colour, Colour): PrivateScope, Public, Static, HideBySig, SpecialName
+    Equals(Colour): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    op_Inequality(Colour, Colour): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct MyGUI.Managed.IntSize: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+    Void .ctor(Int32, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 width : Public
+    Int32 height : Public
+  Methods:
+    op_Equality(IntSize, IntSize): PrivateScope, Public, Static, HideBySig, SpecialName
+    Equals(IntSize): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    op_Inequality(IntSize, IntSize): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct MyGUI.Managed.IntPoint: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+    Void .ctor(Int32, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 left : Public
+    Int32 top : Public
+  Methods:
+    op_Equality(IntPoint, IntPoint): PrivateScope, Public, Static, HideBySig, SpecialName
+    Equals(IntPoint): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    op_Inequality(IntPoint, IntPoint): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct MyGUI.Managed.IntCoord: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+    Void .ctor(Int32, Int32, Int32, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 left : Public
+    Int32 top : Public
+    Int32 width : Public
+    Int32 height : Public
+  Methods:
+    op_Equality(IntCoord, IntCoord): PrivateScope, Public, Static, HideBySig, SpecialName
+    Equals(IntCoord): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    op_Inequality(IntCoord, IntCoord): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct MyGUI.Managed.IntRect: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+    Void .ctor(Int32, Int32, Int32, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 left : Public
+    Int32 top : Public
+    Int32 right : Public
+    Int32 bottom : Public
+  Methods:
+    op_Equality(IntRect, IntRect): PrivateScope, Public, Static, HideBySig, SpecialName
+    Equals(IntRect): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    op_Inequality(IntRect, IntRect): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct MyGUI.Managed.FloatSize: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+    Void .ctor(Single, Single): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Single width : Public
+    Single height : Public
+  Methods:
+    op_Equality(FloatSize, FloatSize): PrivateScope, Public, Static, HideBySig, SpecialName
+    Equals(FloatSize): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    op_Inequality(FloatSize, FloatSize): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct MyGUI.Managed.FloatPoint: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+    Void .ctor(Single, Single): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Single left : Public
+    Single top : Public
+  Methods:
+    op_Equality(FloatPoint, FloatPoint): PrivateScope, Public, Static, HideBySig, SpecialName
+    Equals(FloatPoint): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    op_Inequality(FloatPoint, FloatPoint): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct MyGUI.Managed.FloatCoord: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+    Void .ctor(Single, Single, Single, Single): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Single left : Public
+    Single top : Public
+    Single width : Public
+    Single height : Public
+  Methods:
+    op_Equality(FloatCoord, FloatCoord): PrivateScope, Public, Static, HideBySig, SpecialName
+    Equals(FloatCoord): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    op_Inequality(FloatCoord, FloatCoord): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct MyGUI.Managed.FloatRect: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+    Void .ctor(Single, Single, Single, Single): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Single left : Public
+    Single top : Public
+    Single right : Public
+    Single bottom : Public
+  Methods:
+    op_Equality(FloatRect, FloatRect): PrivateScope, Public, Static, HideBySig, SpecialName
+    Equals(FloatRect): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    op_Inequality(FloatRect, FloatRect): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct MyGUI.Managed.DDWidgetState: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    UInt32 index : Public
+    Boolean update : Public
+    Boolean accept : Public
+    Boolean refuse : Public
+Struct MyGUI.Managed.DDItemInfo: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    MyGUI.Managed.Widget sender : Public
+    UInt32 sender_index : Public
+    MyGUI.Managed.Widget receiver : Public
+    UInt32 receiver_index : Public
+Struct MyGUI.Managed.IBNotifyItemData: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    UInt32 index : Public
+    NotifyItem notify : Public
+    Int32 x : Public
+    Int32 y : Public
+    MyGUI.Managed.MouseButton id : Public
+    MyGUI.Managed.KeyCode code : Public
+    UInt32 key : Public
+Struct MyGUI.Managed.IBNotifyItemData+NotifyItem: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    NotifyItem MousePressed = 0 : Public, Static, Literal, HasDefault
+    NotifyItem MouseReleased = 1 : Public, Static, Literal, HasDefault
+    NotifyItem KeyPressed = 2 : Public, Static, Literal, HasDefault
+    NotifyItem KeyReleased = 3 : Public, Static, Literal, HasDefault
+Struct MyGUI.Managed.IBDrawItemInfo: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    UInt32 index : Public
+    Boolean update : Public
+    Boolean select : Public
+    Boolean active : Public
+    Boolean drag : Public
+    Boolean drop_accept : Public
+    Boolean drop_refuse : Public
+Struct MyGUI.Managed.ToolTipInfo: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    Boolean visible : Public
+    UInt32 index : Public
+    MyGUI.Managed.IntPoint point : Public
+Class MyGUI.Managed.BaseWidget: AutoLayout, AnsiClass, Class, Public, Abstract, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Properties:
+    System.Object UserData 'get set' : 
+  Methods:
+    CreateWidget(WidgetStyle, String, IntCoord, Align, String, String): PrivateScope, Public, HideBySig
+    CreateWidget(String, IntCoord, Align): PrivateScope, Public, HideBySig
+    CreateWidget(String, IntCoord, Align, String): PrivateScope, Public, HideBySig
+    CreateWidgetT(Type, WidgetStyle, String, IntCoord, Align, String, String): PrivateScope, Public, HideBySig
+    GetNativeIntPtr(): PrivateScope, Public, HideBySig
+    get_UserData(): PrivateScope, Public, HideBySig, SpecialName
+    set_UserData(Object): PrivateScope, Public, HideBySig, SpecialName
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class MyGUI.Managed.WidgetCropped: AutoLayout, AnsiClass, Class, Public, Abstract, BeforeFieldInit
+  :MyGUI.Managed.BaseWidget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    MyGUI.Managed.IntCoord Coord 'get set' : 
+    MyGUI.Managed.IntPoint Position 'get set' : 
+    MyGUI.Managed.IntSize Size 'get set' : 
+    Boolean Visible 'get set' : 
+    MyGUI.Managed.Align Align 'get set' : 
+  Methods:
+    GetHeight(): PrivateScope, Public, HideBySig
+    GetWidth(): PrivateScope, Public, HideBySig
+    GetBottom(): PrivateScope, Public, HideBySig
+    GetTop(): PrivateScope, Public, HideBySig
+    GetRight(): PrivateScope, Public, HideBySig
+    GetLeft(): PrivateScope, Public, HideBySig
+    get_Align(): PrivateScope, Public, HideBySig, SpecialName
+    set_Align(Align): PrivateScope, Public, HideBySig, SpecialName
+    GetAbsoluteTop(): PrivateScope, Public, HideBySig
+    GetAbsoluteLeft(): PrivateScope, Public, HideBySig
+    GetAbsoluteCoord(): PrivateScope, Public, HideBySig
+    GetAbsoluteRect(): PrivateScope, Public, HideBySig
+    GetAbsolutePosition(): PrivateScope, Public, HideBySig
+    get_Visible(): PrivateScope, Public, HideBySig, SpecialName
+    set_Visible(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_Size(): PrivateScope, Public, HideBySig, SpecialName
+    set_Size(IntSize): PrivateScope, Public, HideBySig, SpecialName
+    get_Position(): PrivateScope, Public, HideBySig, SpecialName
+    set_Position(IntPoint): PrivateScope, Public, HideBySig, SpecialName
+    get_Coord(): PrivateScope, Public, HideBySig, SpecialName
+    set_Coord(IntCoord): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.WidgetUserData: AutoLayout, AnsiClass, Class, Public, Abstract, BeforeFieldInit
+  :MyGUI.Managed.WidgetCropped
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    ClearUserStrings(): PrivateScope, Public, HideBySig
+    IsUserString(String): PrivateScope, Public, HideBySig
+    ClearUserString(String): PrivateScope, Public, HideBySig
+    GetUserString(String): PrivateScope, Public, HideBySig
+    SetUserString(String, String): PrivateScope, Public, HideBySig
+Class MyGUI.Managed.WidgetEvent: AutoLayout, AnsiClass, Class, Public, Abstract, BeforeFieldInit
+  :MyGUI.Managed.WidgetUserData
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Events:
+    HandleMouseLostFocus EventMouseLostFocus: SpecialName
+    HandleMouseSetFocus EventMouseSetFocus: SpecialName
+    HandleMouseDrag EventMouseDrag: SpecialName
+    HandleMouseMove EventMouseMove: SpecialName
+    HandleMouseWheel EventMouseWheel: SpecialName
+    HandleMouseButtonPressed EventMouseButtonPressed: SpecialName
+    HandleMouseButtonReleased EventMouseButtonReleased: SpecialName
+    HandleMouseButtonClick EventMouseButtonClick: SpecialName
+    HandleMouseButtonDoubleClick EventMouseButtonDoubleClick: SpecialName
+    HandleKeyLostFocus EventKeyLostFocus: SpecialName
+    HandleKeySetFocus EventKeySetFocus: SpecialName
+    HandleKeyButtonPressed EventKeyButtonPressed: SpecialName
+    HandleKeyButtonReleased EventKeyButtonReleased: SpecialName
+    HandleRootMouseChangeFocus EventRootMouseChangeFocus: SpecialName
+    HandleRootKeyChangeFocus EventRootKeyChangeFocus: SpecialName
+    HandleToolTip EventToolTip: SpecialName
+    HandleActionInfo EventActionInfo: SpecialName
+    HandleChangeProperty EventChangeProperty: SpecialName
+  Methods:
+    add_EventChangeProperty(HandleChangeProperty): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventChangeProperty(HandleChangeProperty): PrivateScope, Public, HideBySig, SpecialName
+    add_EventActionInfo(HandleActionInfo): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventActionInfo(HandleActionInfo): PrivateScope, Public, HideBySig, SpecialName
+    add_EventToolTip(HandleToolTip): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventToolTip(HandleToolTip): PrivateScope, Public, HideBySig, SpecialName
+    add_EventRootKeyChangeFocus(HandleRootKeyChangeFocus): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventRootKeyChangeFocus(HandleRootKeyChangeFocus): PrivateScope, Public, HideBySig, SpecialName
+    add_EventRootMouseChangeFocus(HandleRootMouseChangeFocus): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventRootMouseChangeFocus(HandleRootMouseChangeFocus): PrivateScope, Public, HideBySig, SpecialName
+    add_EventKeyButtonReleased(HandleKeyButtonReleased): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventKeyButtonReleased(HandleKeyButtonReleased): PrivateScope, Public, HideBySig, SpecialName
+    add_EventKeyButtonPressed(HandleKeyButtonPressed): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventKeyButtonPressed(HandleKeyButtonPressed): PrivateScope, Public, HideBySig, SpecialName
+    add_EventKeySetFocus(HandleKeySetFocus): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventKeySetFocus(HandleKeySetFocus): PrivateScope, Public, HideBySig, SpecialName
+    add_EventKeyLostFocus(HandleKeyLostFocus): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventKeyLostFocus(HandleKeyLostFocus): PrivateScope, Public, HideBySig, SpecialName
+    add_EventMouseButtonDoubleClick(HandleMouseButtonDoubleClick): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMouseButtonDoubleClick(HandleMouseButtonDoubleClick): PrivateScope, Public, HideBySig, SpecialName
+    add_EventMouseButtonClick(HandleMouseButtonClick): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMouseButtonClick(HandleMouseButtonClick): PrivateScope, Public, HideBySig, SpecialName
+    add_EventMouseButtonReleased(HandleMouseButtonReleased): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMouseButtonReleased(HandleMouseButtonReleased): PrivateScope, Public, HideBySig, SpecialName
+    add_EventMouseButtonPressed(HandleMouseButtonPressed): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMouseButtonPressed(HandleMouseButtonPressed): PrivateScope, Public, HideBySig, SpecialName
+    add_EventMouseWheel(HandleMouseWheel): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMouseWheel(HandleMouseWheel): PrivateScope, Public, HideBySig, SpecialName
+    add_EventMouseMove(HandleMouseMove): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMouseMove(HandleMouseMove): PrivateScope, Public, HideBySig, SpecialName
+    add_EventMouseDrag(HandleMouseDrag): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMouseDrag(HandleMouseDrag): PrivateScope, Public, HideBySig, SpecialName
+    add_EventMouseSetFocus(HandleMouseSetFocus): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMouseSetFocus(HandleMouseSetFocus): PrivateScope, Public, HideBySig, SpecialName
+    add_EventMouseLostFocus(HandleMouseLostFocus): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMouseLostFocus(HandleMouseLostFocus): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.WidgetEvent+HandleChangeProperty: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, String, String): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, String, String, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleActionInfo: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, String, String): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, String, String, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleToolTip: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, ToolTipInfo): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, ToolTipInfo, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleRootKeyChangeFocus: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, Boolean(HasFieldMarshal)): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, Boolean(HasFieldMarshal), AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleRootMouseChangeFocus: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, Boolean(HasFieldMarshal)): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, Boolean(HasFieldMarshal), AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleKeyButtonReleased: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, KeyCode): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, KeyCode, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleKeyButtonPressed: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, KeyCode, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, KeyCode, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleKeySetFocus: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, Widget): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, Widget, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleKeyLostFocus: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, Widget): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, Widget, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleMouseButtonDoubleClick: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleMouseButtonClick: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleMouseButtonReleased: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, Int32, Int32, MouseButton): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, Int32, Int32, MouseButton, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleMouseButtonPressed: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, Int32, Int32, MouseButton): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, Int32, Int32, MouseButton, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleMouseWheel: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, Int32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, Int32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleMouseMove: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, Int32, Int32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, Int32, Int32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleMouseDrag: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, Int32, Int32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, Int32, Int32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleMouseSetFocus: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, Widget): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, Widget, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.WidgetEvent+HandleMouseLostFocus: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, Widget): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, Widget, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.Widget: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.WidgetEvent
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String Caption 'get set' : 
+    Single Alpha 'get set' : 
+    Boolean InheritsAlpha 'get set' : 
+    Boolean NeedKeyFocus 'get set' : 
+    Boolean NeedMouseFocus 'get set' : 
+    Boolean InheritsPick 'get set' : 
+    Boolean Enabled 'get set' : 
+    System.String Pointer 'get set' : 
+    Boolean NeedToolTip 'get set' : 
+    Boolean EnableToolTip 'get set' : 
+  Methods:
+    SetCaptionWithNewLine(String): PrivateScope, Public, HideBySig
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    ChangeWidgetSkin(String): PrivateScope, Public, HideBySig
+    get_EnableToolTip(): PrivateScope, Public, HideBySig, SpecialName
+    set_EnableToolTip(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_NeedToolTip(): PrivateScope, Public, HideBySig, SpecialName
+    set_NeedToolTip(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    GetClientWidget(): PrivateScope, Public, HideBySig
+    GetClientCoord(): PrivateScope, Public, HideBySig
+    get_Pointer(): PrivateScope, Public, HideBySig, SpecialName
+    set_Pointer(String): PrivateScope, Public, HideBySig, SpecialName
+    SetEnabledSilent(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    get_Enabled(): PrivateScope, Public, HideBySig, SpecialName
+    set_Enabled(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    SetMaskPick(String): PrivateScope, Public, HideBySig
+    get_InheritsPick(): PrivateScope, Public, HideBySig, SpecialName
+    set_InheritsPick(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_NeedMouseFocus(): PrivateScope, Public, HideBySig, SpecialName
+    set_NeedMouseFocus(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_NeedKeyFocus(): PrivateScope, Public, HideBySig, SpecialName
+    set_NeedKeyFocus(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    FindWidget(String): PrivateScope, Public, HideBySig
+    GetChildAt(UInt32): PrivateScope, Public, HideBySig
+    GetChildCount(): PrivateScope, Public, HideBySig
+    GetParent(): PrivateScope, Public, HideBySig
+    IsRootWidget(): PrivateScope, Public, HideBySig
+    SetColour(Colour): PrivateScope, Public, HideBySig
+    SetState(String): PrivateScope, Public, HideBySig
+    get_InheritsAlpha(): PrivateScope, Public, HideBySig, SpecialName
+    set_InheritsAlpha(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_Alpha(): PrivateScope, Public, HideBySig, SpecialName
+    set_Alpha(Single): PrivateScope, Public, HideBySig, SpecialName
+    get_Caption(): PrivateScope, Public, HideBySig, SpecialName
+    set_Caption(String): PrivateScope, Public, HideBySig, SpecialName
+    SetAlign(Align): PrivateScope, Public, HideBySig
+    SetRealCoord(FloatCoord): PrivateScope, Public, HideBySig
+    SetRealCoord(Single, Single, Single, Single): PrivateScope, Public, HideBySig
+    SetRealSize(FloatSize): PrivateScope, Public, HideBySig
+    SetRealSize(Single, Single): PrivateScope, Public, HideBySig
+    SetRealPosition(FloatPoint): PrivateScope, Public, HideBySig
+    SetRealPosition(Single, Single): PrivateScope, Public, HideBySig
+    SetCoord(IntCoord): PrivateScope, Public, HideBySig
+    SetCoord(Int32, Int32, Int32, Int32): PrivateScope, Public, HideBySig
+    SetSize(IntSize): PrivateScope, Public, HideBySig
+    SetSize(Int32, Int32): PrivateScope, Public, HideBySig
+    SetPosition(IntPoint): PrivateScope, Public, HideBySig
+    SetPosition(Int32, Int32): PrivateScope, Public, HideBySig
+    GetName(): PrivateScope, Public, HideBySig
+Class MyGUI.Managed.TabItem: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Int32 ButtonWidth 'get set' : 
+    System.String ItemName 'get set' : 
+    System.Object ItemData 'get set' : 
+  Methods:
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    RemoveItem(): PrivateScope, Public, HideBySig
+    SetItemSelected(): PrivateScope, Public, HideBySig
+    get_ItemData(): PrivateScope, Public, HideBySig, SpecialName
+    set_ItemData(Object): PrivateScope, Public, HideBySig, SpecialName
+    get_ItemName(): PrivateScope, Public, HideBySig, SpecialName
+    set_ItemName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ButtonWidth(): PrivateScope, Public, HideBySig, SpecialName
+    set_ButtonWidth(Int32): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.MenuItem: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String ItemName 'get set' : 
+    System.Object ItemData 'get set' : 
+    System.String ItemId 'get set' : 
+    MyGUI.Managed.MenuItemType ItemType 'get set' : 
+  Methods:
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    GetItemChild(): PrivateScope, Public, HideBySig
+    GetMenuCtrlParent(): PrivateScope, Public, HideBySig
+    SetItemChildVisible(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    get_ItemType(): PrivateScope, Public, HideBySig, SpecialName
+    set_ItemType(MenuItemType): PrivateScope, Public, HideBySig, SpecialName
+    CreateItemChild(): PrivateScope, Public, HideBySig
+    GetItemIndex(): PrivateScope, Public, HideBySig
+    get_ItemId(): PrivateScope, Public, HideBySig, SpecialName
+    set_ItemId(String): PrivateScope, Public, HideBySig, SpecialName
+    RemoveItem(): PrivateScope, Public, HideBySig
+    get_ItemData(): PrivateScope, Public, HideBySig, SpecialName
+    set_ItemData(Object): PrivateScope, Public, HideBySig, SpecialName
+    get_ItemName(): PrivateScope, Public, HideBySig, SpecialName
+    set_ItemName(String): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.Window: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Boolean AutoAlpha 'get set' : 
+    MyGUI.Managed.IntSize MinSize 'get set' : 
+    MyGUI.Managed.IntSize MaxSize 'get set' : 
+    Boolean Snap 'get set' : 
+  Events:
+    HandleWindowButtonPressed EventWindowButtonPressed: SpecialName
+    HandleWindowChangeCoord EventWindowChangeCoord: SpecialName
+  Methods:
+    add_EventWindowChangeCoord(HandleWindowChangeCoord): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventWindowChangeCoord(HandleWindowChangeCoord): PrivateScope, Public, HideBySig, SpecialName
+    add_EventWindowButtonPressed(HandleWindowButtonPressed): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventWindowButtonPressed(HandleWindowButtonPressed): PrivateScope, Public, HideBySig, SpecialName
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    get_Snap(): PrivateScope, Public, HideBySig, SpecialName
+    set_Snap(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    SetMaxSize(Int32, Int32): PrivateScope, Public, HideBySig
+    get_MaxSize(): PrivateScope, Public, HideBySig, SpecialName
+    set_MaxSize(IntSize): PrivateScope, Public, HideBySig, SpecialName
+    SetMinSize(Int32, Int32): PrivateScope, Public, HideBySig
+    get_MinSize(): PrivateScope, Public, HideBySig, SpecialName
+    set_MinSize(IntSize): PrivateScope, Public, HideBySig, SpecialName
+    get_AutoAlpha(): PrivateScope, Public, HideBySig, SpecialName
+    set_AutoAlpha(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    SetVisibleSmooth(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+Class MyGUI.Managed.Window+HandleWindowChangeCoord: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Window): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Window, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.Window+HandleWindowButtonPressed: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Window, String): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Window, String, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.VScrollBar: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt32 ScrollRange 'get set' : 
+    UInt32 ScrollPosition 'get set' : 
+    UInt32 ScrollPage 'get set' : 
+    UInt32 ScrollViewPage 'get set' : 
+    Int32 TrackSize 'get set' : 
+    Int32 MinTrackSize 'get set' : 
+    Boolean MoveToClick 'get set' : 
+  Events:
+    HandleScrollChangePosition EventScrollChangePosition: SpecialName
+  Methods:
+    add_EventScrollChangePosition(HandleScrollChangePosition): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventScrollChangePosition(HandleScrollChangePosition): PrivateScope, Public, HideBySig, SpecialName
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    get_MoveToClick(): PrivateScope, Public, HideBySig, SpecialName
+    set_MoveToClick(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_MinTrackSize(): PrivateScope, Public, HideBySig, SpecialName
+    set_MinTrackSize(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_TrackSize(): PrivateScope, Public, HideBySig, SpecialName
+    set_TrackSize(Int32): PrivateScope, Public, HideBySig, SpecialName
+    GetLineSize(): PrivateScope, Public, HideBySig
+    get_ScrollViewPage(): PrivateScope, Public, HideBySig, SpecialName
+    set_ScrollViewPage(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    get_ScrollPage(): PrivateScope, Public, HideBySig, SpecialName
+    set_ScrollPage(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    get_ScrollPosition(): PrivateScope, Public, HideBySig, SpecialName
+    set_ScrollPosition(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    get_ScrollRange(): PrivateScope, Public, HideBySig, SpecialName
+    set_ScrollRange(UInt32): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.VScrollBar+HandleScrollChangePosition: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(VScrollBar, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(VScrollBar, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.TabBar: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt32 ItemCount 'get ' : 
+    UInt32 IndexSelected 'get set' : 
+    MyGUI.Managed.TabItem ItemSelected 'get set' : 
+    Int32 ButtonDefaultWidth 'get set' : 
+    Boolean ButtonAutoWidth 'get set' : 
+    Boolean SmoothShow 'get set' : 
+  Events:
+    HandleTabChangeSelect EventTabChangeSelect: SpecialName
+  Methods:
+    add_EventTabChangeSelect(HandleTabChangeSelect): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventTabChangeSelect(HandleTabChangeSelect): PrivateScope, Public, HideBySig, SpecialName
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    get_SmoothShow(): PrivateScope, Public, HideBySig, SpecialName
+    set_SmoothShow(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_ButtonAutoWidth(): PrivateScope, Public, HideBySig, SpecialName
+    set_ButtonAutoWidth(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_ButtonDefaultWidth(): PrivateScope, Public, HideBySig, SpecialName
+    set_ButtonDefaultWidth(Int32): PrivateScope, Public, HideBySig, SpecialName
+    GetButtonWidth(TabItem): PrivateScope, Public, HideBySig
+    GetButtonWidthAt(UInt32): PrivateScope, Public, HideBySig
+    SetButtonWidth(TabItem, Int32): PrivateScope, Public, HideBySig
+    SetButtonWidthAt(UInt32, Int32): PrivateScope, Public, HideBySig
+    BeginToItemSelected(): PrivateScope, Public, HideBySig
+    BeginToItemLast(): PrivateScope, Public, HideBySig
+    BeginToItemFirst(): PrivateScope, Public, HideBySig
+    BeginToItem(TabItem): PrivateScope, Public, HideBySig
+    BeginToItemAt(UInt32): PrivateScope, Public, HideBySig
+    GetItemName(TabItem): PrivateScope, Public, HideBySig
+    GetItemNameAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemName(TabItem, String): PrivateScope, Public, HideBySig
+    SetItemNameAt(UInt32, String): PrivateScope, Public, HideBySig
+    GetItemData(TabItem): PrivateScope, Public, HideBySig
+    GetItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    ClearItemData(TabItem): PrivateScope, Public, HideBySig
+    ClearItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemData(TabItem, Object): PrivateScope, Public, HideBySig
+    SetItemDataAt(UInt32, Object): PrivateScope, Public, HideBySig
+    get_ItemSelected(): PrivateScope, Public, HideBySig, SpecialName
+    set_ItemSelected(TabItem): PrivateScope, Public, HideBySig, SpecialName
+    get_IndexSelected(): PrivateScope, Public, HideBySig, SpecialName
+    set_IndexSelected(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    FindItemWith(String): PrivateScope, Public, HideBySig
+    FindItemIndexWith(String): PrivateScope, Public, HideBySig
+    FindItemIndex(TabItem): PrivateScope, Public, HideBySig
+    GetItemIndex(TabItem): PrivateScope, Public, HideBySig
+    GetItemAt(UInt32): PrivateScope, Public, HideBySig
+    RemoveAllItems(): PrivateScope, Public, HideBySig
+    RemoveItem(TabItem): PrivateScope, Public, HideBySig
+    RemoveItemAt(UInt32): PrivateScope, Public, HideBySig
+    AddItem(String): PrivateScope, Public, HideBySig
+    AddItem(String, Object): PrivateScope, Public, HideBySig
+    InsertItem(TabItem, String, Object): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String, Object): PrivateScope, Public, HideBySig
+    get_ItemCount(): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.TabBar+HandleTabChangeSelect: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(TabBar, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(TabBar, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.StaticText: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String FontName 'get set' : 
+    Int32 FontHeight 'get set' : 
+    MyGUI.Managed.Align TextAlign 'get set' : 
+    MyGUI.Managed.Colour TextColour 'get set' : 
+  Methods:
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    get_TextColour(): PrivateScope, Public, HideBySig, SpecialName
+    set_TextColour(Colour): PrivateScope, Public, HideBySig, SpecialName
+    get_TextAlign(): PrivateScope, Public, HideBySig, SpecialName
+    set_TextAlign(Align): PrivateScope, Public, HideBySig, SpecialName
+    get_FontHeight(): PrivateScope, Public, HideBySig, SpecialName
+    set_FontHeight(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_FontName(): PrivateScope, Public, HideBySig, SpecialName
+    set_FontName(String): PrivateScope, Public, HideBySig, SpecialName
+    GetTextSize(): PrivateScope, Public, HideBySig
+    GetTextRegion(): PrivateScope, Public, HideBySig
+Class MyGUI.Managed.StaticImage: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt32 ImageIndex 'get set' : 
+    UInt32 ItemSelect 'get set' : 
+  Methods:
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    SetItemName(String): PrivateScope, Public, HideBySig
+    SetItemGroup(String): PrivateScope, Public, HideBySig
+    SetItemResource(Guid): PrivateScope, Public, HideBySig
+    SetItemResource(String): PrivateScope, Public, HideBySig
+    GetItemFrameRate(UInt32): PrivateScope, Public, HideBySig
+    SetItemFrameRate(UInt32, Single): PrivateScope, Public, HideBySig
+    DeleteAllItemFrames(UInt32): PrivateScope, Public, HideBySig
+    DeleteItemFrame(UInt32, UInt32): PrivateScope, Public, HideBySig
+    SetItemFrame(UInt32, UInt32, IntCoord): PrivateScope, Public, HideBySig
+    InsertItemFrameDublicate(UInt32, UInt32, UInt32): PrivateScope, Public, HideBySig
+    AddItemFrameDublicate(UInt32, UInt32): PrivateScope, Public, HideBySig
+    InsertItemFrame(UInt32, UInt32, IntCoord): PrivateScope, Public, HideBySig
+    AddItemFrame(UInt32, IntCoord): PrivateScope, Public, HideBySig
+    DeleteAllItems(): PrivateScope, Public, HideBySig
+    DeleteItem(UInt32): PrivateScope, Public, HideBySig
+    SetItem(UInt32, IntCoord): PrivateScope, Public, HideBySig
+    AddItem(IntCoord): PrivateScope, Public, HideBySig
+    InsertItem(UInt32, IntCoord): PrivateScope, Public, HideBySig
+    ResetItemSelect(): PrivateScope, Public, HideBySig
+    get_ItemSelect(): PrivateScope, Public, HideBySig, SpecialName
+    set_ItemSelect(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    GetItemCount(): PrivateScope, Public, HideBySig
+    get_ImageIndex(): PrivateScope, Public, HideBySig, SpecialName
+    set_ImageIndex(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    SetImageTile(IntSize): PrivateScope, Public, HideBySig
+    SetImageCoord(IntCoord): PrivateScope, Public, HideBySig
+    SetImageRect(IntRect): PrivateScope, Public, HideBySig
+    SetImageTexture(String): PrivateScope, Public, HideBySig
+    SetImageInfo(String, IntCoord, IntSize): PrivateScope, Public, HideBySig
+Class MyGUI.Managed.ScrollView: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Boolean VisibleVScroll 'get set' : 
+    Boolean VisibleHScroll 'get set' : 
+    MyGUI.Managed.Align CanvasAlign 'get set' : 
+    MyGUI.Managed.IntSize CanvasSize 'get set' : 
+  Methods:
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    SetCanvasSize(Int32, Int32): PrivateScope, Public, HideBySig
+    get_CanvasSize(): PrivateScope, Public, HideBySig, SpecialName
+    set_CanvasSize(IntSize): PrivateScope, Public, HideBySig, SpecialName
+    get_CanvasAlign(): PrivateScope, Public, HideBySig, SpecialName
+    set_CanvasAlign(Align): PrivateScope, Public, HideBySig, SpecialName
+    get_VisibleHScroll(): PrivateScope, Public, HideBySig, SpecialName
+    set_VisibleHScroll(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_VisibleVScroll(): PrivateScope, Public, HideBySig, SpecialName
+    set_VisibleVScroll(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.ProgressBar: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt32 ProgressRange 'get set' : 
+    UInt32 ProgressPosition 'get set' : 
+    Boolean ProgressAutoTrack 'get set' : 
+    MyGUI.Managed.Align ProgressStartPoint 'get set' : 
+  Methods:
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    get_ProgressStartPoint(): PrivateScope, Public, HideBySig, SpecialName
+    set_ProgressStartPoint(Align): PrivateScope, Public, HideBySig, SpecialName
+    get_ProgressAutoTrack(): PrivateScope, Public, HideBySig, SpecialName
+    set_ProgressAutoTrack(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_ProgressPosition(): PrivateScope, Public, HideBySig, SpecialName
+    set_ProgressPosition(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    get_ProgressRange(): PrivateScope, Public, HideBySig, SpecialName
+    set_ProgressRange(UInt32): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.MenuCtrl: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt32 ItemCount 'get ' : 
+    Boolean PopupAccept 'get set' : 
+  Events:
+    HandleMenuCtrlAccept EventMenuCtrlAccept: SpecialName
+    HandleMenuCtrlClose EventMenuCtrlClose: SpecialName
+  Methods:
+    add_EventMenuCtrlClose(HandleMenuCtrlClose): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMenuCtrlClose(HandleMenuCtrlClose): PrivateScope, Public, HideBySig, SpecialName
+    add_EventMenuCtrlAccept(HandleMenuCtrlAccept): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMenuCtrlAccept(HandleMenuCtrlAccept): PrivateScope, Public, HideBySig, SpecialName
+    GetMenuItemParent(): PrivateScope, Public, HideBySig
+    get_PopupAccept(): PrivateScope, Public, HideBySig, SpecialName
+    set_PopupAccept(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    SetItemType(MenuItem, MenuItemType): PrivateScope, Public, HideBySig
+    SetItemTypeAt(UInt32, MenuItemType): PrivateScope, Public, HideBySig
+    GetItemType(MenuItem): PrivateScope, Public, HideBySig
+    GetItemTypeAt(UInt32): PrivateScope, Public, HideBySig
+    RemoveItemChild(MenuItem): PrivateScope, Public, HideBySig
+    RemoveItemChildAt(UInt32): PrivateScope, Public, HideBySig
+    CreateItemChild(MenuItem): PrivateScope, Public, HideBySig
+    CreateItemChildAt(UInt32): PrivateScope, Public, HideBySig
+    GetItemChild(MenuItem): PrivateScope, Public, HideBySig
+    GetItemChildAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemChildVisible(MenuItem, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    SetItemChildVisibleAt(UInt32, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    FindItemIndexWith(String): PrivateScope, Public, HideBySig
+    GetItemName(MenuItem): PrivateScope, Public, HideBySig
+    GetItemNameAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemName(MenuItem, String): PrivateScope, Public, HideBySig
+    SetItemNameAt(UInt32, String): PrivateScope, Public, HideBySig
+    GetItemIndexById(String): PrivateScope, Public, HideBySig
+    GetItemById(String): PrivateScope, Public, HideBySig
+    GetItemId(MenuItem): PrivateScope, Public, HideBySig
+    GetItemIdAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemId(MenuItem, String): PrivateScope, Public, HideBySig
+    SetItemIdAt(UInt32, String): PrivateScope, Public, HideBySig
+    GetItemData(MenuItem): PrivateScope, Public, HideBySig
+    GetItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    ClearItemData(MenuItem): PrivateScope, Public, HideBySig
+    ClearItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemData(MenuItem, Object): PrivateScope, Public, HideBySig
+    SetItemDataAt(UInt32, Object): PrivateScope, Public, HideBySig
+    FindItemWith(String): PrivateScope, Public, HideBySig
+    FindItemIndex(MenuItem): PrivateScope, Public, HideBySig
+    GetItemIndex(MenuItem): PrivateScope, Public, HideBySig
+    GetItemAt(UInt32): PrivateScope, Public, HideBySig
+    RemoveAllItems(): PrivateScope, Public, HideBySig
+    RemoveItem(MenuItem): PrivateScope, Public, HideBySig
+    RemoveItemAt(UInt32): PrivateScope, Public, HideBySig
+    AddItem(String): PrivateScope, Public, HideBySig
+    AddItem(String, MenuItemType): PrivateScope, Public, HideBySig
+    AddItem(String, MenuItemType, String): PrivateScope, Public, HideBySig
+    AddItem(String, MenuItemType, String, Object): PrivateScope, Public, HideBySig
+    InsertItem(MenuItem, String, MenuItemType, String, Object): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String, MenuItemType): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String, MenuItemType, String): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String, MenuItemType, String, Object): PrivateScope, Public, HideBySig
+    get_ItemCount(): PrivateScope, Public, HideBySig, SpecialName
+    SetVisibleSmooth(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+Class MyGUI.Managed.MenuCtrl+HandleMenuCtrlClose: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(MenuCtrl): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(MenuCtrl, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.MenuCtrl+HandleMenuCtrlAccept: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(MenuCtrl, MenuItem): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(MenuCtrl, MenuItem, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.PopupMenu: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.MenuCtrl
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class MyGUI.Managed.MultiListBox: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt32 ColumnCount 'get ' : 
+    UInt32 ItemCount 'get ' : 
+    UInt32 IndexSelected 'get set' : 
+  Events:
+    HandleListSelectAccept EventListSelectAccept: SpecialName
+    HandleListChangePosition EventListChangePosition: SpecialName
+  Methods:
+    add_EventListChangePosition(HandleListChangePosition): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventListChangePosition(HandleListChangePosition): PrivateScope, Public, HideBySig, SpecialName
+    add_EventListSelectAccept(HandleListSelectAccept): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventListSelectAccept(HandleListSelectAccept): PrivateScope, Public, HideBySig, SpecialName
+    GetSubItemDataAt(UInt32, UInt32): PrivateScope, Public, HideBySig
+    ClearSubItemDataAt(UInt32, UInt32): PrivateScope, Public, HideBySig
+    SetSubItemDataAt(UInt32, UInt32, Object): PrivateScope, Public, HideBySig
+    FindSubItemWith(UInt32, String): PrivateScope, Public, HideBySig
+    GetSubItemNameAt(UInt32, UInt32): PrivateScope, Public, HideBySig
+    SetSubItemNameAt(UInt32, UInt32, String): PrivateScope, Public, HideBySig
+    GetItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    ClearItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemDataAt(UInt32, Object): PrivateScope, Public, HideBySig
+    ClearIndexSelected(): PrivateScope, Public, HideBySig
+    get_IndexSelected(): PrivateScope, Public, HideBySig, SpecialName
+    set_IndexSelected(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    GetItemNameAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemNameAt(UInt32, String): PrivateScope, Public, HideBySig
+    SwapItemsAt(UInt32, UInt32): PrivateScope, Public, HideBySig
+    RemoveAllItems(): PrivateScope, Public, HideBySig
+    RemoveItemAt(UInt32): PrivateScope, Public, HideBySig
+    AddItem(String): PrivateScope, Public, HideBySig
+    AddItem(String, Object): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String, Object): PrivateScope, Public, HideBySig
+    get_ItemCount(): PrivateScope, Public, HideBySig, SpecialName
+    GetColumnDataAt(UInt32): PrivateScope, Public, HideBySig
+    ClearColumnDataAt(UInt32): PrivateScope, Public, HideBySig
+    SetColumnDataAt(UInt32, Object): PrivateScope, Public, HideBySig
+    SortByColumn(UInt32, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    GetColumnWidthAt(UInt32): PrivateScope, Public, HideBySig
+    GetColumnNameAt(UInt32): PrivateScope, Public, HideBySig
+    SetColumnWidthAt(UInt32, Int32): PrivateScope, Public, HideBySig
+    SetColumnNameAt(UInt32, String): PrivateScope, Public, HideBySig
+    RemoveAllColumns(): PrivateScope, Public, HideBySig
+    RemoveColumnAt(UInt32): PrivateScope, Public, HideBySig
+    AddColumn(String, Int32): PrivateScope, Public, HideBySig
+    AddColumn(String, Int32, Object): PrivateScope, Public, HideBySig
+    InsertColumnAt(UInt32, String, Int32): PrivateScope, Public, HideBySig
+    InsertColumnAt(UInt32, String, Int32, Object): PrivateScope, Public, HideBySig
+    get_ColumnCount(): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.MultiListBox+HandleListChangePosition: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(MultiListBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(MultiListBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.MultiListBox+HandleListSelectAccept: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(MultiListBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(MultiListBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.MessageBox: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Window
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Events:
+    HandleMessageBoxResult EventMessageBoxResult: SpecialName
+  Methods:
+    add_EventMessageBoxResult(HandleMessageBoxResult): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMessageBoxResult(HandleMessageBoxResult): PrivateScope, Public, HideBySig, SpecialName
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    SetMessageModal(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    SetMessageStyle(MessageBoxStyle): PrivateScope, Public, HideBySig
+    SetMessageButton(MessageBoxStyle): PrivateScope, Public, HideBySig
+    EndMessage(MessageBoxStyle): PrivateScope, Public, HideBySig
+    EndMessage(): PrivateScope, Public, HideBySig
+    SetWindowFade(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    SetMessageIcon(MessageBoxStyle): PrivateScope, Public, HideBySig
+    GetDefaultLayer(): PrivateScope, Public, HideBySig
+    SetSmoothShow(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    AddButtonName(String): PrivateScope, Public, HideBySig
+    SetMessageText(String): PrivateScope, Public, HideBySig
+Class MyGUI.Managed.MessageBox+HandleMessageBoxResult: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(MessageBox, MessageBoxStyle): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(MessageBox, MessageBoxStyle, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.MenuBar: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.MenuCtrl
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class MyGUI.Managed.ListBox: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt32 ItemCount 'get ' : 
+    UInt32 IndexSelected 'get set' : 
+  Events:
+    HandleListSelectAccept EventListSelectAccept: SpecialName
+    HandleListChangePosition EventListChangePosition: SpecialName
+    HandleListMouseItemActivate EventListMouseItemActivate: SpecialName
+    HandleListMouseItemFocus EventListMouseItemFocus: SpecialName
+    HandleListChangeScroll EventListChangeScroll: SpecialName
+  Methods:
+    add_EventListChangeScroll(HandleListChangeScroll): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventListChangeScroll(HandleListChangeScroll): PrivateScope, Public, HideBySig, SpecialName
+    add_EventListMouseItemFocus(HandleListMouseItemFocus): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventListMouseItemFocus(HandleListMouseItemFocus): PrivateScope, Public, HideBySig, SpecialName
+    add_EventListMouseItemActivate(HandleListMouseItemActivate): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventListMouseItemActivate(HandleListMouseItemActivate): PrivateScope, Public, HideBySig, SpecialName
+    add_EventListChangePosition(HandleListChangePosition): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventListChangePosition(HandleListChangePosition): PrivateScope, Public, HideBySig, SpecialName
+    add_EventListSelectAccept(HandleListSelectAccept): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventListSelectAccept(HandleListSelectAccept): PrivateScope, Public, HideBySig, SpecialName
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    GetOptimalHeight(): PrivateScope, Public, HideBySig
+    SetScrollVisible(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    IsItemSelectedVisible(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    IsItemVisibleAt(UInt32, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    BeginToItemSelected(): PrivateScope, Public, HideBySig
+    BeginToItemLast(): PrivateScope, Public, HideBySig
+    BeginToItemFirst(): PrivateScope, Public, HideBySig
+    BeginToItemAt(UInt32): PrivateScope, Public, HideBySig
+    GetItemNameAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemNameAt(UInt32, String): PrivateScope, Public, HideBySig
+    GetItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    ClearItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemDataAt(UInt32, Object): PrivateScope, Public, HideBySig
+    ClearIndexSelected(): PrivateScope, Public, HideBySig
+    get_IndexSelected(): PrivateScope, Public, HideBySig, SpecialName
+    set_IndexSelected(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    FindItemIndexWith(String): PrivateScope, Public, HideBySig
+    SwapItemsAt(UInt32, UInt32): PrivateScope, Public, HideBySig
+    RemoveAllItems(): PrivateScope, Public, HideBySig
+    RemoveItemAt(UInt32): PrivateScope, Public, HideBySig
+    AddItem(String): PrivateScope, Public, HideBySig
+    AddItem(String, Object): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String, Object): PrivateScope, Public, HideBySig
+    get_ItemCount(): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.ListBox+HandleListChangeScroll: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ListBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ListBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ListBox+HandleListMouseItemFocus: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ListBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ListBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ListBox+HandleListMouseItemActivate: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ListBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ListBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ListBox+HandleListChangePosition: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ListBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ListBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ListBox+HandleListSelectAccept: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ListBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ListBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.DDContainer: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.Widget
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Boolean NeedDragDrop 'get set' : 
+  Events:
+    HandleStartDrag EventStartDrag: SpecialName
+    HandleRequestDrop EventRequestDrop: SpecialName
+    HandleDropResult EventDropResult: SpecialName
+    HandleChangeDDState EventChangeDDState: SpecialName
+    HandleDragWidgetInfo RequestDragWidgetInfo: SpecialName
+  Methods:
+    add_RequestDragWidgetInfo(HandleDragWidgetInfo): PrivateScope, Public, HideBySig, SpecialName
+    remove_RequestDragWidgetInfo(HandleDragWidgetInfo): PrivateScope, Public, HideBySig, SpecialName
+    add_EventChangeDDState(HandleChangeDDState): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventChangeDDState(HandleChangeDDState): PrivateScope, Public, HideBySig, SpecialName
+    add_EventDropResult(HandleDropResult): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventDropResult(HandleDropResult): PrivateScope, Public, HideBySig, SpecialName
+    add_EventRequestDrop(HandleRequestDrop): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventRequestDrop(HandleRequestDrop): PrivateScope, Public, HideBySig, SpecialName
+    add_EventStartDrag(HandleStartDrag): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventStartDrag(HandleStartDrag): PrivateScope, Public, HideBySig, SpecialName
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    get_NeedDragDrop(): PrivateScope, Public, HideBySig, SpecialName
+    set_NeedDragDrop(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.DDContainer+HandleDragWidgetInfo: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(DDContainer, Widget&, IntCoord&): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(DDContainer, Widget&, IntCoord&, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(Widget&, IntCoord&, IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.DDContainer+HandleChangeDDState: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(DDContainer, DDItemState): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(DDContainer, DDItemState, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.DDContainer+HandleDropResult: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(DDContainer, DDItemInfo, Boolean(HasFieldMarshal)): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(DDContainer, DDItemInfo, Boolean(HasFieldMarshal), AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.DDContainer+HandleRequestDrop: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(DDContainer, DDItemInfo, Boolean&): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(DDContainer, DDItemInfo, Boolean&, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(Boolean&, IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.DDContainer+HandleStartDrag: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(DDContainer, DDItemInfo, Boolean&): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(DDContainer, DDItemInfo, Boolean&, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(Boolean&, IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ItemBox: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.DDContainer
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt32 ItemCount 'get ' : 
+    UInt32 IndexSelected 'get set' : 
+    Boolean ItemBoxAlignVert 'get set' : 
+  Events:
+    HandleCreateWidgetItem RequestCreateWidgetItem: SpecialName
+    HandleCoordItem RequestCoordItem: SpecialName
+    HandleDrawItem RequestDrawItem: SpecialName
+    HandleSelectItemAccept EventSelectItemAccept: SpecialName
+    HandleChangeItemPosition EventChangeItemPosition: SpecialName
+    HandleMouseItemActivate EventMouseItemActivate: SpecialName
+    HandleNotifyItem EventNotifyItem: SpecialName
+  Methods:
+    add_EventNotifyItem(HandleNotifyItem): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventNotifyItem(HandleNotifyItem): PrivateScope, Public, HideBySig, SpecialName
+    add_EventMouseItemActivate(HandleMouseItemActivate): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventMouseItemActivate(HandleMouseItemActivate): PrivateScope, Public, HideBySig, SpecialName
+    add_EventChangeItemPosition(HandleChangeItemPosition): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventChangeItemPosition(HandleChangeItemPosition): PrivateScope, Public, HideBySig, SpecialName
+    add_EventSelectItemAccept(HandleSelectItemAccept): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventSelectItemAccept(HandleSelectItemAccept): PrivateScope, Public, HideBySig, SpecialName
+    add_RequestDrawItem(HandleDrawItem): PrivateScope, Public, HideBySig, SpecialName
+    remove_RequestDrawItem(HandleDrawItem): PrivateScope, Public, HideBySig, SpecialName
+    add_RequestCoordItem(HandleCoordItem): PrivateScope, Public, HideBySig, SpecialName
+    remove_RequestCoordItem(HandleCoordItem): PrivateScope, Public, HideBySig, SpecialName
+    add_RequestCreateWidgetItem(HandleCreateWidgetItem): PrivateScope, Public, HideBySig, SpecialName
+    remove_RequestCreateWidgetItem(HandleCreateWidgetItem): PrivateScope, Public, HideBySig, SpecialName
+    ResetDrag(): PrivateScope, Public, HideBySig
+    GetWidgetByIndex(UInt32): PrivateScope, Public, HideBySig
+    GetWidgetDrag(): PrivateScope, Public, HideBySig
+    GetIndexByWidget(Widget): PrivateScope, Public, HideBySig
+    get_ItemBoxAlignVert(): PrivateScope, Public, HideBySig, SpecialName
+    set_ItemBoxAlignVert(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    GetItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    ClearItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemDataAt(UInt32, Object): PrivateScope, Public, HideBySig
+    ClearIndexSelected(): PrivateScope, Public, HideBySig
+    get_IndexSelected(): PrivateScope, Public, HideBySig, SpecialName
+    set_IndexSelected(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    RedrawAllItems(): PrivateScope, Public, HideBySig
+    RedrawItemAt(UInt32): PrivateScope, Public, HideBySig
+    RemoveAllItems(): PrivateScope, Public, HideBySig
+    RemoveItemAt(UInt32): PrivateScope, Public, HideBySig
+    AddItem(): PrivateScope, Public, HideBySig
+    AddItem(Object): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, Object): PrivateScope, Public, HideBySig
+    get_ItemCount(): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.ItemBox+HandleNotifyItem: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ItemBox, IBNotifyItemData): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ItemBox, IBNotifyItemData, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ItemBox+HandleMouseItemActivate: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ItemBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ItemBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ItemBox+HandleChangeItemPosition: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ItemBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ItemBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ItemBox+HandleSelectItemAccept: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ItemBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ItemBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ItemBox+HandleDrawItem: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ItemBox, Widget, IBDrawItemInfo): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ItemBox, Widget, IBDrawItemInfo, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ItemBox+HandleCoordItem: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ItemBox, IntCoord&, Boolean(HasFieldMarshal)): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ItemBox, IntCoord&, Boolean(HasFieldMarshal), AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IntCoord&, IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ItemBox+HandleCreateWidgetItem: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ItemBox, Widget): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ItemBox, Widget, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.HScrollBar: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.VScrollBar
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class MyGUI.Managed.EditBox: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.StaticText
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt32 TextCursor 'get set' : 
+    System.String OnlyText 'get set' : 
+    UInt32 TextLength 'get ' : 
+    Boolean OverflowToTheLeft 'get set' : 
+    UInt32 MaxTextLength 'get set' : 
+    Boolean EditReadOnly 'get set' : 
+    Boolean EditPassword 'get set' : 
+    Boolean EditMultiLine 'get set' : 
+    Boolean EditStatic 'get set' : 
+    UInt32 PasswordChar 'get set' : 
+    Boolean EditWordWrap 'get set' : 
+    Boolean TabPrinting 'get set' : 
+    Boolean InvertSelected 'get set' : 
+    Boolean VisibleVScroll 'get set' : 
+    UInt32 VScrollPosition 'get set' : 
+    Boolean VisibleHScroll 'get set' : 
+    UInt32 HScrollPosition 'get set' : 
+  Events:
+    HandleEditSelectAccept EventEditSelectAccept: SpecialName
+    HandleEditTextChange EventEditTextChange: SpecialName
+  Methods:
+    add_EventEditTextChange(HandleEditTextChange): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventEditTextChange(HandleEditTextChange): PrivateScope, Public, HideBySig, SpecialName
+    add_EventEditSelectAccept(HandleEditSelectAccept): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventEditSelectAccept(HandleEditSelectAccept): PrivateScope, Public, HideBySig, SpecialName
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    get_HScrollPosition(): PrivateScope, Public, HideBySig, SpecialName
+    set_HScrollPosition(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    GetHScrollRange(): PrivateScope, Public, HideBySig
+    get_VisibleHScroll(): PrivateScope, Public, HideBySig, SpecialName
+    set_VisibleHScroll(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_VScrollPosition(): PrivateScope, Public, HideBySig, SpecialName
+    set_VScrollPosition(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    GetVScrollRange(): PrivateScope, Public, HideBySig
+    get_VisibleVScroll(): PrivateScope, Public, HideBySig, SpecialName
+    set_VisibleVScroll(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_InvertSelected(): PrivateScope, Public, HideBySig, SpecialName
+    set_InvertSelected(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_TabPrinting(): PrivateScope, Public, HideBySig, SpecialName
+    set_TabPrinting(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_EditWordWrap(): PrivateScope, Public, HideBySig, SpecialName
+    set_EditWordWrap(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    SetPasswordChar(String): PrivateScope, Public, HideBySig
+    get_PasswordChar(): PrivateScope, Public, HideBySig, SpecialName
+    set_PasswordChar(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    get_EditStatic(): PrivateScope, Public, HideBySig, SpecialName
+    set_EditStatic(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_EditMultiLine(): PrivateScope, Public, HideBySig, SpecialName
+    set_EditMultiLine(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_EditPassword(): PrivateScope, Public, HideBySig, SpecialName
+    set_EditPassword(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_EditReadOnly(): PrivateScope, Public, HideBySig, SpecialName
+    set_EditReadOnly(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    EraseText(UInt32, UInt32): PrivateScope, Public, HideBySig
+    AddText(String): PrivateScope, Public, HideBySig
+    InsertText(String, UInt32): PrivateScope, Public, HideBySig
+    get_MaxTextLength(): PrivateScope, Public, HideBySig, SpecialName
+    set_MaxTextLength(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    get_OverflowToTheLeft(): PrivateScope, Public, HideBySig, SpecialName
+    set_OverflowToTheLeft(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_TextLength(): PrivateScope, Public, HideBySig, SpecialName
+    get_OnlyText(): PrivateScope, Public, HideBySig, SpecialName
+    set_OnlyText(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TextCursor(): PrivateScope, Public, HideBySig, SpecialName
+    set_TextCursor(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    SetTextSelectionColour(Colour): PrivateScope, Public, HideBySig
+    IsTextSelection(): PrivateScope, Public, HideBySig
+    GetTextSelection(): PrivateScope, Public, HideBySig
+    DeleteTextSelection(): PrivateScope, Public, HideBySig
+    SetTextSelection(UInt32, UInt32): PrivateScope, Public, HideBySig
+    GetTextInterval(UInt32, UInt32): PrivateScope, Public, HideBySig
+    GetTextSelectionLength(): PrivateScope, Public, HideBySig
+    GetTextSelectionEnd(): PrivateScope, Public, HideBySig
+    GetTextSelectionStart(): PrivateScope, Public, HideBySig
+    SetTextIntervalColour(UInt32, UInt32, Colour): PrivateScope, Public, HideBySig
+Class MyGUI.Managed.EditBox+HandleEditTextChange: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(EditBox): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(EditBox, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.EditBox+HandleEditSelectAccept: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(EditBox): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(EditBox, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ComboBox: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.EditBox
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt32 ItemCount 'get ' : 
+    UInt32 IndexSelected 'get set' : 
+    Boolean ComboModeDrop 'get set' : 
+    Boolean SmoothShow 'get set' : 
+    UInt32 MaxListHeight 'get set' : 
+  Events:
+    HandleComboAccept EventComboAccept: SpecialName
+    HandleComboChangePosition EventComboChangePosition: SpecialName
+  Methods:
+    add_EventComboChangePosition(HandleComboChangePosition): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventComboChangePosition(HandleComboChangePosition): PrivateScope, Public, HideBySig, SpecialName
+    add_EventComboAccept(HandleComboAccept): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventComboAccept(HandleComboAccept): PrivateScope, Public, HideBySig, SpecialName
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    get_MaxListHeight(): PrivateScope, Public, HideBySig, SpecialName
+    set_MaxListHeight(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    get_SmoothShow(): PrivateScope, Public, HideBySig, SpecialName
+    set_SmoothShow(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_ComboModeDrop(): PrivateScope, Public, HideBySig, SpecialName
+    set_ComboModeDrop(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    BeginToItemSelected(): PrivateScope, Public, HideBySig
+    BeginToItemLast(): PrivateScope, Public, HideBySig
+    BeginToItemFirst(): PrivateScope, Public, HideBySig
+    BeginToItemAt(UInt32): PrivateScope, Public, HideBySig
+    GetItemNameAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemNameAt(UInt32, String): PrivateScope, Public, HideBySig
+    GetItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    ClearItemDataAt(UInt32): PrivateScope, Public, HideBySig
+    SetItemDataAt(UInt32, Object): PrivateScope, Public, HideBySig
+    ClearIndexSelected(): PrivateScope, Public, HideBySig
+    get_IndexSelected(): PrivateScope, Public, HideBySig, SpecialName
+    set_IndexSelected(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    FindItemIndexWith(String): PrivateScope, Public, HideBySig
+    RemoveAllItems(): PrivateScope, Public, HideBySig
+    RemoveItemAt(UInt32): PrivateScope, Public, HideBySig
+    AddItem(String): PrivateScope, Public, HideBySig
+    AddItem(String, Object): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String): PrivateScope, Public, HideBySig
+    InsertItemAt(UInt32, String, Object): PrivateScope, Public, HideBySig
+    get_ItemCount(): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.ComboBox+HandleComboChangePosition: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ComboBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ComboBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.ComboBox+HandleComboAccept: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(ComboBox, UInt32): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(ComboBox, UInt32, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class MyGUI.Managed.Button: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.StaticText
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Boolean ButtonPressed 'get set' : 
+    Boolean StateCheck 'get set' : 
+    UInt32 ImageIndex 'get set' : 
+    Boolean ModeImage 'get set' : 
+  Methods:
+    SetProperty(String, String): PrivateScope, Public, HideBySig
+    GetStaticImage(): PrivateScope, Public, HideBySig
+    get_ModeImage(): PrivateScope, Public, HideBySig, SpecialName
+    set_ModeImage(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_ImageIndex(): PrivateScope, Public, HideBySig, SpecialName
+    set_ImageIndex(UInt32): PrivateScope, Public, HideBySig, SpecialName
+    get_StateCheck(): PrivateScope, Public, HideBySig, SpecialName
+    set_StateCheck(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    get_ButtonPressed(): PrivateScope, Public, HideBySig, SpecialName
+    set_ButtonPressed(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.GuiFactory: AutoLayout, AnsiClass, Class, Public, Abstract
+Class MyGUI.Managed.Gui: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :MyGUI.Managed.GuiFactory
+  Properties:
+    Boolean PointerVisible 'get set' : 
+    MyGUI.Managed.Widget MouseFocusWidget 'get ' : 
+    MyGUI.Managed.Widget KeyFocusWidget 'get set' : 
+    Boolean MouseFocus 'get ' : 
+    Boolean KeyFocus 'get ' : 
+    MyGUI.Managed.Gui Instance 'get ' : 
+  Events:
+    HandleParserUserData EventParserUserData: SpecialName
+  Methods:
+    get_Instance(): PrivateScope, Public, Static, HideBySig, SpecialName
+    DebugOut(String): PrivateScope, Public, HideBySig
+    CreateWidget(String, IntCoord, Align, String): PrivateScope, Public, HideBySig
+    CreateWidget(String, IntCoord, Align, String, String): PrivateScope, Public, HideBySig
+    CreateWidgetT(BaseWidget, WidgetStyle, String, String, IntCoord, Align, String, String): PrivateScope, Public, HideBySig
+    CreateWidgetT(Type, String, IntCoord, Align, String, String): PrivateScope, Public, HideBySig
+    DestroyWidget(Widget): PrivateScope, Public, HideBySig
+    get_KeyFocus(): PrivateScope, Public, HideBySig, SpecialName
+    get_MouseFocus(): PrivateScope, Public, HideBySig, SpecialName
+    get_KeyFocusWidget(): PrivateScope, Public, HideBySig, SpecialName
+    set_KeyFocusWidget(Widget): PrivateScope, Public, HideBySig, SpecialName
+    get_MouseFocusWidget(): PrivateScope, Public, HideBySig, SpecialName
+    ResetKeyFocus(): PrivateScope, Public, HideBySig
+    LoadResource(String): PrivateScope, Public, HideBySig
+    AddWidgetModal(Widget): PrivateScope, Public, HideBySig
+    RemoveWidgetModal(Widget): PrivateScope, Public, HideBySig
+    UpWidget(Widget): PrivateScope, Public, HideBySig
+    SetProperty(Widget, String, String): PrivateScope, Public, HideBySig
+    LoadLayout(String, Widget, String): PrivateScope, Public, HideBySig
+    LoadLayout(String, String): PrivateScope, Public, HideBySig
+    LoadLayout(String, Widget): PrivateScope, Public, HideBySig
+    LoadLayout(String): PrivateScope, Public, HideBySig
+    AttachToLayer(String, Widget): PrivateScope, Public, HideBySig
+    UnloadLayout(List`1): PrivateScope, Public, HideBySig
+    FindWidgetT(basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced, basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    FindWidgetT(basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced, basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced): PrivateScope, Public, HideBySig
+    FindWidgetT(basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    FindWidgetT(basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced): PrivateScope, Public, HideBySig
+    FindWidgetT(basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced, basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    FindWidgetT(basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced, basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced): PrivateScope, Public, HideBySig
+    FindWidgetT(basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced, Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig
+    FindWidgetT(basic_string<char\,std::char_traits<char>\,std::allocator<char> >* IsImplicitlyDereferenced): PrivateScope, Public, HideBySig
+    get_PointerVisible(): PrivateScope, Public, HideBySig, SpecialName
+    set_PointerVisible(Boolean(HasFieldMarshal)): PrivateScope, Public, HideBySig, SpecialName
+    add_EventParserUserData(HandleParserUserData): PrivateScope, Public, HideBySig, SpecialName
+    remove_EventParserUserData(HandleParserUserData): PrivateScope, Public, HideBySig, SpecialName
+Class MyGUI.Managed.Gui+HandleParserUserData: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Widget, String, String): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Widget, String, String, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Struct MyGUI.Managed.Align: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MyGUI.Managed.Align HCenter = 0 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.Align VCenter = 0 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.Align Center = 0 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.Align Left = 2 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.Align Right = 4 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.Align HStretch = 6 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.Align Top = 8 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.Align Bottom = 16 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.Align VStretch = 24 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.Align Stretch = 30 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.Align Default = 10 : Public, Static, Literal, HasDefault
+Struct MyGUI.Managed.KeyCode: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MyGUI.Managed.KeyCode None = 0 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Escape = 1 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode One = 2 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Two = 3 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Three = 4 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Four = 5 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Five = 6 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Six = 7 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Seven = 8 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Eight = 9 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Nine = 10 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Zero = 11 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Minus = 12 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Equals = 13 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Backspace = 14 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Tab = 15 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Q = 16 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode W = 17 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode E = 18 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode R = 19 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode T = 20 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Y = 21 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode U = 22 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode I = 23 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode O = 24 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode P = 25 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode LeftBracket = 26 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode RightBracket = 27 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Return = 28 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode LeftControl = 29 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode A = 30 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode S = 31 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode D = 32 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F = 33 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode G = 34 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode H = 35 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode J = 36 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode K = 37 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode L = 38 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Semicolon = 39 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Apostrophe = 40 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Grave = 41 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode LeftShift = 42 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Backslash = 43 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Z = 44 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode X = 45 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode C = 46 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode V = 47 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode B = 48 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode N = 49 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode M = 50 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Comma = 51 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Period = 52 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Slash = 53 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode RightShift = 54 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Multiply = 55 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode LeftAlt = 56 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Space = 57 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Capital = 58 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F1 = 59 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F2 = 60 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F3 = 61 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F4 = 62 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F5 = 63 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F6 = 64 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F7 = 65 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F8 = 66 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F9 = 67 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F10 = 68 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode NumLock = 69 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode ScrollLock = 70 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Numpad7 = 71 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Numpad8 = 72 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Numpad9 = 73 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Subtract = 74 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Numpad4 = 75 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Numpad5 = 76 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Numpad6 = 77 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Add = 78 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Numpad1 = 79 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Numpad2 = 80 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Numpad3 = 81 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Numpad0 = 82 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Decimal = 83 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode OEM_102 = 86 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F11 = 87 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F12 = 88 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F13 = 100 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F14 = 101 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode F15 = 102 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Kana = 112 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode ABNT_C1 = 115 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode YesConvert = 121 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode NoConvert = 123 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Yen = 125 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode ABNT_C2 = 126 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode NumpadEquals = 141 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode PrevTrack = 144 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode At = 145 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Colon = 146 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Underline = 147 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Kanji = 148 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Stop = 149 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode AX = 150 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Unlabeled = 151 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode NextTrack = 153 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode NumpadEnter = 156 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode RightControl = 157 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Mute = 160 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Calculator = 161 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode PlayPause = 162 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode MediaStop = 164 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode VolumeDown = 174 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode VolumeUp = 176 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode WebHome = 178 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode NumpadComma = 179 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Divide = 181 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode SysRq = 183 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode RightAlt = 184 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Pause = 197 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Home = 199 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode ArrowUp = 200 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode PageUp = 201 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode ArrowLeft = 203 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode ArrowRight = 205 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode End = 207 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode ArrowDown = 208 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode PageDown = 209 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Insert = 210 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Delete = 211 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode LeftWindows = 219 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode RightWindow = 220 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode RightWindows = 220 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode AppMenu = 221 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Power = 222 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Sleep = 223 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Wake = 227 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode WebSearch = 229 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode WebFavorites = 230 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode WebRefresh = 231 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode WebStop = 232 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode WebForward = 233 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode WebBack = 234 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode MyComputer = 235 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode Mail = 236 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.KeyCode MediaSelect = 237 : Public, Static, Literal, HasDefault
+Struct MyGUI.Managed.MouseButton: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MyGUI.Managed.MouseButton Left = 0 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MouseButton Right = 1 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MouseButton Middle = 2 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MouseButton Button0 = 0 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MouseButton Button1 = 1 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MouseButton Button2 = 2 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MouseButton Button3 = 3 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MouseButton Button4 = 4 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MouseButton Button5 = 5 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MouseButton Button6 = 6 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MouseButton Button7 = 7 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MouseButton None = -1 : Public, Static, Literal, HasDefault
+Struct MyGUI.Managed.WidgetStyle: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MyGUI.Managed.WidgetStyle Overlapped = 2 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.WidgetStyle Child = 0 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.WidgetStyle Popup = 1 : Public, Static, Literal, HasDefault
+Struct MyGUI.Managed.MenuItemType: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MyGUI.Managed.MenuItemType Normal = 0 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MenuItemType Popup = 1 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MenuItemType Separator = 2 : Public, Static, Literal, HasDefault
+Struct MyGUI.Managed.MessageBoxStyle: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MyGUI.Managed.MessageBoxStyle None = 0 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Ok = 1 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Yes = 2 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle No = 4 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Abort = 8 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Retry = 16 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Ignore = 32 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Cancel = 64 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Try = 128 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Continue = 256 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Button1 = 512 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Button2 = 1024 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Button3 = 2048 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Button4 = 4096 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle IconDefault = 8192 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle IconInfo = 8192 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle IconQuest = 16384 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle IconError = 32768 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle IconWarning = 65536 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Icon1 = 8192 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Icon2 = 16384 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Icon3 = 32768 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Icon4 = 65536 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Icon5 = 131072 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Icon6 = 262144 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Icon7 = 524288 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.MessageBoxStyle Icon8 = 1048576 : Public, Static, Literal, HasDefault
+Struct MyGUI.Managed.DDItemState: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MyGUI.Managed.DDItemState None = 0 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.DDItemState Start = 1 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.DDItemState End = 2 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.DDItemState Miss = 3 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.DDItemState Accept = 4 : Public, Static, Literal, HasDefault
+    MyGUI.Managed.DDItemState Refuse = 5 : Public, Static, Literal, HasDefault
