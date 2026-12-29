@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{76CFAF17-9BA7-4158-A197-8870179DEB40}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ogre.QuickGUISharp</RootNamespace>
+    <AssemblyName>Ogre.QuickGUISharp</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\Bin\Ogre1.6.5\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;NET_2_0;OGRE_1_6_5</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\Bin\Ogre1.6.5\</OutputPath>
+    <DefineConstants>TRACE;NET_2_0;OGRE_1_6_5</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Mogre, Version=1.6.5.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Libs\Moge1.6.5\Mogre.dll</HintPath>
+    </Reference>
+    <Reference Include="MOIS, Version=1.1.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Libs\Moge1.6.5\MOIS.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="QuickGUIButton.cs" />
+    <Compile Include="QuickGUIComboBox.cs" />
+    <Compile Include="QuickGUIEventArgs.cs" />
+    <Compile Include="QuickGUIImage.cs" />
+    <Compile Include="QuickGUILabel.cs" />
+    <Compile Include="QuickGUIList.cs" />
+    <Compile Include="QuickGUIListItem.cs" />
+    <Compile Include="QuickGUIManager.cs" />
+    <Compile Include="QuickGUIMenu.cs" />
+    <Compile Include="QuickGUIMenuList.cs" />
+    <Compile Include="QuickGUIMouseButtonId.cs" />
+    <Compile Include="QuickGUIMouseCursor.cs" />
+    <Compile Include="QuickGUINStateButton.cs" />
+    <Compile Include="QuickGUIPanel.cs" />
+    <Compile Include="QuickGUIQuad.cs" />
+    <Compile Include="QuickGUIRenderer.cs" />
+    <Compile Include="QuickGUISheet.cs" />
+    <Compile Include="QuickGUIText.cs" />
+    <Compile Include="QuickGUITextBox.cs" />
+    <Compile Include="QuickGUITextCursor.cs" />
+    <Compile Include="QuickGUITitleBar.cs" />
+    <Compile Include="QuickGUIWidget.cs" />
+    <Compile Include="QuickGUIWindow.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
