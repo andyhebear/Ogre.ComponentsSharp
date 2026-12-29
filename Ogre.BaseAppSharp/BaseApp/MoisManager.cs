@@ -72,7 +72,9 @@ namespace ogre.BaseAppSharp
             pl.Insert("w32_mouse", "DISCL_FOREGROUND");
             pl.Insert("w32_keyboard", "DISCL_FOREGROUND");
             pl.Insert("w32_keyboard", "DISCL_NONEXCLUSIVE");
-
+            //对模拟摇杆的支持,实际是不支持
+            pl.Insert("w32_joystick", "DISCL_FOREGROUND");
+            pl.Insert("w32_joystick", "DISCL_NONEXCLUSIVE");
             this.mInputMgr = InputManager.CreateInputSystem(pl);
             if (this.mInputMgr == null)
                 return false;

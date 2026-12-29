@@ -15,7 +15,7 @@ namespace ogre.BaseAppSharp
     public partial class MogreForm : Form
     {
 
-        private readonly Vector2 WND_SIZE = new Vector2(800, 600);
+        protected readonly Vector2 WND_SIZE = new Vector2(800, 600);
         protected OgreWindow mogreWin;
 
         public MogreForm() {
@@ -29,10 +29,10 @@ namespace ogre.BaseAppSharp
         /// begin this form show,this must set.
         /// </summary>
         /// <param name="window"></param>
-        public void OgreWindowSet(OgreWindow window) {
+        public virtual void OgreWindowSet(OgreWindow window) {
             mogreWin = window;
         }
-        void MogreForm_Resize(object sender, EventArgs e) {
+        protected virtual void MogreForm_Resize(object sender, EventArgs e) {
 
             mogreWin.ResizeWindow(this.Width, this.Height);
         }
