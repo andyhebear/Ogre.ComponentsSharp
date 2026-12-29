@@ -1,0 +1,2 @@
+坑 4 值得单独说——它是 MOGRE SharedPtr 陷阱的新变体
+诊断链：退出码是裸 AV 而非托管异常 → AV 在终结器线程；D3D9 不崩、GL 崩、切机位才崩（GC 分配压力）→ 时序相关。根因：TextureManager.Remove 之后，我们持有的 TexturePtr 是最后一份引用却不释放，GC 终结器线程 release → 归零 → Ogre 析构 GL 纹理 → glDeleteTextures 在无 GL 上下文的终结器线程执行 → 进程直接死。这给既有的“借用不 Dispose”规矩补了一个必要例外：Get 类借用 → 不 Dispose；Create 类所有者在 Manager.Remove 后 → 必须主线程 Dispose 自己那份。已修 4 处（SplattingManager/TerrainTile/TerrainManager/demo 局部）。HydraxWater 的 Destroy 路径理论上同样适用（其 GL 冒烟靠 TerminateProcess 跳过终结队列掩盖了退出阶段，但运行中 Destroy/重建路径未按此复核）
