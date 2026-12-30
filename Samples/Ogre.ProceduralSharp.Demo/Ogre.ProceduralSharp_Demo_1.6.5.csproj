@@ -4,12 +4,12 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{BBCEE5B3-350A-4F45-B489-9D1CA2DD6D3F}</ProjectGuid>
+    <ProjectGuid>{B9E8BF0F-4E84-423B-9681-18263626D771}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>Ogre.BaseAppSharp.Demo</RootNamespace>
-    <AssemblyName>Ogre.BaseAppSharp.Demo</AssemblyName>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <RootNamespace>Ogre.ProceduralSharp_Demo</RootNamespace>
+    <AssemblyName>Ogre.ProceduralSharp_Demo</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <TargetFrameworkProfile />
   </PropertyGroup>
@@ -18,8 +18,8 @@
     <DebugSymbols>true</DebugSymbols>
     <DebugType>full</DebugType>
     <Optimize>false</Optimize>
-    <OutputPath>..\Bin\Mogre1.7.4\</OutputPath>
-    <DefineConstants>TRACE;DEBUG;OGRE_1_7_4</DefineConstants>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;NET_2_0;OGRE_1_6_5</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
@@ -28,20 +28,20 @@
     <PlatformTarget>x86</PlatformTarget>
     <DebugType>pdbonly</DebugType>
     <Optimize>true</Optimize>
-    <OutputPath>..\Bin\Mogre1.7.4\</OutputPath>
-    <DefineConstants>TRACE;OGRE_1_7_4</DefineConstants>
+    <OutputPath>..\Bin\Mogre1.6.5\</OutputPath>
+    <DefineConstants>TRACE;NET_2_0;OGRE_1_6_5</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="Mogre, Version=1.7.4.37514, Culture=neutral, processorArchitecture=x86">
+    <Reference Include="Mogre, Version=1.6.5.0, Culture=neutral, processorArchitecture=x86">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\Libs\Mogre1.7.4Net4.0\Mogre.dll</HintPath>
+      <HintPath>..\..\Libs\Moge1.6.5\Mogre.dll</HintPath>
     </Reference>
     <Reference Include="MOIS, Version=1.1.0.0, Culture=neutral, processorArchitecture=x86">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\Libs\Mogre1.7.4Net4.0\MOIS.dll</HintPath>
+      <HintPath>..\..\Libs\Moge1.6.5\MOIS.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Data" />
@@ -51,7 +51,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Demo_SampleApp.cs" />
+    <Compile Include="Demo_ProceduralSharp.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -82,13 +82,17 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\..\Ogre.BaseAppSharp\Ogre.BaseAppSharp_1.7.4.csproj">
-      <Project>{3f932046-60f1-40ac-96f9-8d967299bbe5}</Project>
-      <Name>Ogre.BaseAppSharp_1.7.4</Name>
+    <ProjectReference Include="..\..\Ogre.BaseAppSharp\Ogre.BaseAppSharp_1.6.5.csproj">
+      <Project>{8a25dd75-b558-45ca-9745-6a1dc2894ea8}</Project>
+      <Name>Ogre.BaseAppSharp_1.6.5</Name>
     </ProjectReference>
-    <ProjectReference Include="..\..\Ogre.SdkTrayUISharp\Ogre.SdkTrayUISharp_1.7.4.csproj">
-      <Project>{ea93710d-714e-455f-8ac4-a9c6e3c575c1}</Project>
-      <Name>Ogre.SdkTrayUISharp_1.7.4</Name>
+    <ProjectReference Include="..\..\Ogre.ProceduralSharp\Ogre.ProceduralSharp_1.6.5.csproj">
+      <Project>{0452ae5a-c8f5-43aa-88a4-16e24ae7c6c4}</Project>
+      <Name>Ogre.ProceduralSharp_1.6.5</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\Ogre.SdkTrayUISharp\Ogre.SdkTrayUISharp_1.6.5.csproj">
+      <Project>{6c486b30-1129-47d2-b102-222911516c96}</Project>
+      <Name>Ogre.SdkTrayUISharp_1.6.5</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

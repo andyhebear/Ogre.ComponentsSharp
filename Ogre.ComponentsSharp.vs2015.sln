@@ -37,13 +37,17 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ogre.QuickGUISharp_1.6.5", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ogre.QuickGUISharp_1.7.4", "Ogre.QuickGUISharp\Ogre.QuickGUISharp_1.7.4.csproj", "{B9A8CF8B-7134-4CD7-93A3-6CE6CF8C2220}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ogre.BaseAppSharp.Demo_1.6.5", "Samples\Ogre.BaseAppSharp.Demo\Ogre.BaseAppSharp.Demo_1.6.5.csproj", "{8D2389EB-2326-4D06-8FDA-5FA46EB983B4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ogre.BaseAppSharp_Demo_1.6.5", "Samples\Ogre.BaseAppSharp.Demo\Ogre.BaseAppSharp_Demo_1.6.5.csproj", "{8D2389EB-2326-4D06-8FDA-5FA46EB983B4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ogre.BaseAppSharp.Demo_1.7.4", "Samples\Ogre.BaseAppSharp.Demo\Ogre.BaseAppSharp.Demo_1.7.4.csproj", "{BBCEE5B3-350A-4F45-B489-9D1CA2DD6D3F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ogre.BaseAppSharp_Demo_1.7.4", "Samples\Ogre.BaseAppSharp.Demo\Ogre.BaseAppSharp_Demo_1.7.4.csproj", "{BBCEE5B3-350A-4F45-B489-9D1CA2DD6D3F}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Ogre1.6.5", "Ogre1.6.5", "{9F06627A-0887-4401-BE97-7C59A2504A5E}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Ogre1.7.4", "Ogre1.7.4", "{924287B8-86A8-489E-8678-A05DF8360A7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ogre.ProceduralSharp_Demo_1.6.5", "Samples\Ogre.ProceduralSharp.Demo\Ogre.ProceduralSharp_Demo_1.6.5.csproj", "{B9E8BF0F-4E84-423B-9681-18263626D771}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ogre.ProceduralSharp.Demo_1.7.4", "Samples\Ogre.ProceduralSharp.Demo\Ogre.ProceduralSharp.Demo_1.7.4.csproj", "{498738CB-CE0D-424D-B465-1A5AB05BAE40}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -181,6 +185,22 @@ Global
 		{BBCEE5B3-350A-4F45-B489-9D1CA2DD6D3F}.Release|Any CPU.Build.0 = Release|Any CPU
 		{BBCEE5B3-350A-4F45-B489-9D1CA2DD6D3F}.Release|x86.ActiveCfg = Release|Any CPU
 		{BBCEE5B3-350A-4F45-B489-9D1CA2DD6D3F}.Release|x86.Build.0 = Release|Any CPU
+		{B9E8BF0F-4E84-423B-9681-18263626D771}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9E8BF0F-4E84-423B-9681-18263626D771}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9E8BF0F-4E84-423B-9681-18263626D771}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{B9E8BF0F-4E84-423B-9681-18263626D771}.Debug|x86.Build.0 = Debug|Any CPU
+		{B9E8BF0F-4E84-423B-9681-18263626D771}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9E8BF0F-4E84-423B-9681-18263626D771}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9E8BF0F-4E84-423B-9681-18263626D771}.Release|x86.ActiveCfg = Release|Any CPU
+		{B9E8BF0F-4E84-423B-9681-18263626D771}.Release|x86.Build.0 = Release|Any CPU
+		{498738CB-CE0D-424D-B465-1A5AB05BAE40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{498738CB-CE0D-424D-B465-1A5AB05BAE40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{498738CB-CE0D-424D-B465-1A5AB05BAE40}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{498738CB-CE0D-424D-B465-1A5AB05BAE40}.Debug|x86.Build.0 = Debug|Any CPU
+		{498738CB-CE0D-424D-B465-1A5AB05BAE40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{498738CB-CE0D-424D-B465-1A5AB05BAE40}.Release|Any CPU.Build.0 = Release|Any CPU
+		{498738CB-CE0D-424D-B465-1A5AB05BAE40}.Release|x86.ActiveCfg = Release|Any CPU
+		{498738CB-CE0D-424D-B465-1A5AB05BAE40}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -204,5 +224,7 @@ Global
 		{BBCEE5B3-350A-4F45-B489-9D1CA2DD6D3F} = {924287B8-86A8-489E-8678-A05DF8360A7D}
 		{9F06627A-0887-4401-BE97-7C59A2504A5E} = {D8C36EE0-F958-43C1-ADD6-501E1B8D45AE}
 		{924287B8-86A8-489E-8678-A05DF8360A7D} = {D8C36EE0-F958-43C1-ADD6-501E1B8D45AE}
+		{B9E8BF0F-4E84-423B-9681-18263626D771} = {9F06627A-0887-4401-BE97-7C59A2504A5E}
+		{498738CB-CE0D-424D-B465-1A5AB05BAE40} = {924287B8-86A8-489E-8678-A05DF8360A7D}
 	EndGlobalSection
 EndGlobal

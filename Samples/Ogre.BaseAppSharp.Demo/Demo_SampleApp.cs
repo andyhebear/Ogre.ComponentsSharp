@@ -1,6 +1,6 @@
 ﻿
 
-namespace Ogre.BaseAppSharp.Demo
+namespace Ogre.BaseAppSharp_Demo
 {
 
     using System;

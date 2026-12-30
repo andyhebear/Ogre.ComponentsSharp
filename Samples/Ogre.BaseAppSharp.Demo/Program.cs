@@ -4,7 +4,7 @@ using System.Collections.Generic;
 
 using System.Windows.Forms;
 
-namespace Ogre.BaseAppSharp.Demo
+namespace Ogre.BaseAppSharp_Demo
 {
     static class Program
     {
