@@ -10,7 +10,7 @@ namespace Ogre.ProceduralSharp_Demo
     using ogre.ProceduralSharp;
 
     class Demo_ProceduralSharp : ogre.BaseAppSharp.BaseApplication
-    //public class ogre.BaseAppSharp.OgreWindow
+    //: ogre.BaseAppSharp.OgreWindow
     {
 
         public Demo_ProceduralSharp() {

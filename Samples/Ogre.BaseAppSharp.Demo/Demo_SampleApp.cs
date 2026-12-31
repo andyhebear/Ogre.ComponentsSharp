@@ -11,7 +11,7 @@ namespace Ogre.BaseAppSharp_Demo
     using Mogre;
 
     public class Demo_SampleApp : ogre.BaseAppSharp.BaseApplication
-    //public class Demo_MogreProcedural:ogre.BaseAppSharp.OgreWindow
+    //:ogre.BaseAppSharp.OgreWindow
     {
 
         public Demo_SampleApp() {

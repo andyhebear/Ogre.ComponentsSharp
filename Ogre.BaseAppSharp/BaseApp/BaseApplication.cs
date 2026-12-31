@@ -56,6 +56,8 @@ namespace ogre.BaseAppSharp
             catch (Exception e) {
                 Console.WriteLine(e);
 
+                LogManager.Singleton.LogMessage(LogMessageLevel.LML_CRITICAL, e.ToString());
+
                 System.Windows.Forms.MessageBox.Show(
                 e.Message, "Error",
                 System.Windows.Forms.MessageBoxButtons.OK,
@@ -68,6 +70,8 @@ namespace ogre.BaseAppSharp
                 }
                 catch(Exception e) {
                     Console.WriteLine(e);
+
+                    LogManager.Singleton.LogMessage(LogMessageLevel.LML_CRITICAL, e.ToString());
 
                     System.Windows.Forms.MessageBox.Show(
                     e.Message, "Error",
@@ -94,7 +98,7 @@ namespace ogre.BaseAppSharp
             }
 
         }
-        void createCompositor() {
+        protected virtual void CreateCompositor() {
         }
         private bool Setup() {
             createLogManager();
@@ -107,7 +111,7 @@ namespace ogre.BaseAppSharp
             this.ChooseSceneManager();
             this.CreateCamera();
             this.CreateViewports();
-            createCompositor();
+            this.CreateCompositor();
 
             TextureManager.Singleton.DefaultNumMipmaps = 5;
 
@@ -141,9 +145,26 @@ namespace ogre.BaseAppSharp
             this.mTrayMgr._HookMouseEvent();
             //
             this.AddFrameLstn(new RootLstn(RootLstn.TypeLstn.FrameRendering, this.OnFrameRendering));
+            try {
+                HookEvents();
+            }
+            catch(Exception e) {
+                Console.WriteLine(e);
+                LogManager.Singleton.LogMessage(LogMessageLevel.LML_CRITICAL, e.ToString());
+
+                System.Windows.Forms.MessageBox.Show(
+                e.Message, "Error",
+                System.Windows.Forms.MessageBoxButtons.OK,
+                System.Windows.Forms.MessageBoxIcon.Error);
+            }
             return true;
         }
+        protected virtual void HookEvents() {
 
+        }
+        protected virtual void UnHookEvents() {
+
+        }
         // 只设置这个渲染系统确实有的配置项。不同版本的插件配置项不一样：1.6.5 的 D3D9 没有
         // FSAA、Resource Creation Policy、VSync Interval，对不存在的项调用 SetConfigOption 会抛异常。
         private static void SetOption(RenderSystem renderSys, string name, string value) {
@@ -241,6 +262,25 @@ namespace ogre.BaseAppSharp
                             foundit = true;
                         }
                     }
+                    else if(str == "Direct3D12 Rendering Subsystem") {
+                        if(renderSys.Name == "Direct3D12 Rendering Subsystem") {
+                            SetOption(renderSys, "Allow NVPerfHUD", "No");
+                            //SetOption(renderSys, "Display Frequency", "60");                  
+                            SetOption(renderSys, "FSAA", "0");
+                            SetOption(renderSys, "Floating-point mode", "Fastest");
+                            SetOption(renderSys, "Full Screen", "No");
+                            //SetOption(renderSys, "RTT Preferred Mode", "FBO");
+                            //SetOption(renderSys, "Rendering Device", "");
+                            SetOption(renderSys, "Resource Creation Policy", "Create on all devices");
+                            SetOption(renderSys, "VSync", "No");
+                            SetOption(renderSys, "VSync Interval", "1");
+                            SetOption(renderSys, "Video Mode", "800 x 600 @ 32-bit colour");
+                            SetOption(renderSys, "sRGB Gamma Conversion", "No");
+                            SetOption(renderSys, "Anti aliasing", "Level 2");
+                            this.mRoot.RenderSystem = renderSys;
+                            foundit = true;
+                        }
+                    }
                     //else {
 
                     //}
@@ -288,11 +328,11 @@ namespace ogre.BaseAppSharp
             //return true;
         }
 
-        private void ChooseSceneManager() {
+        protected virtual void ChooseSceneManager() {
             this.mSceneMgr = this.mRoot.CreateSceneManager(SceneType.ST_GENERIC);
         }
 
-        private void CreateCamera() {
+        protected virtual void CreateCamera() {
             this.mCam = this.mSceneMgr.CreateCamera("MainCamera");
             this.mCam.NearClipDistance = 0.1f;
             this.mCam.FarClipDistance = 1000f;
@@ -415,6 +455,31 @@ namespace ogre.BaseAppSharp
         }
 
         protected virtual void Shutdown() {
+            try {
+                UnHookEvents();
+            }
+            catch(Exception e) {
+                Console.WriteLine(e);
+                LogManager.Singleton.LogMessage(LogMessageLevel.LML_CRITICAL, e.ToString());
+
+                System.Windows.Forms.MessageBox.Show(
+                e.Message, "Error",
+                System.Windows.Forms.MessageBoxButtons.OK,
+                System.Windows.Forms.MessageBoxIcon.Error);
+
+            }
+            try {
+                OnDestory();
+            }
+            catch(Exception e) {
+                LogManager.Singleton.LogMessage( LogMessageLevel.LML_CRITICAL,e.ToString());
+
+                System.Windows.Forms.MessageBox.Show(
+                e.Message, "Error",
+                System.Windows.Forms.MessageBoxButtons.OK,
+                System.Windows.Forms.MessageBoxIcon.Error);
+
+            }
             LogManager.Singleton.LogMessage("[Shutdown] begin");
             if(mInput != null) {
                 mInput.Shutdown();
@@ -440,6 +505,10 @@ namespace ogre.BaseAppSharp
             LogManager.Singleton.LogMessage("[Shutdown] root.Shutdown done");
             mRoot = null;
             LogManager.Singleton.LogMessage("[Shutdown] all done");
+        }
+
+        protected virtual void OnDestory() {
+           
         }
 
         #region IDisposable 成员
