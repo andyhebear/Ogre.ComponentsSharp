@@ -67,7 +67,7 @@ namespace Ogre.CaelumSharp_Demo
             // Generates every type of primitive
             //Default settings
             this.cs = new CaelumSystem(this.Root, this.SceneMgr, CaelumSystem.CaelumComponent.Default);
-            this.cs.TimeScale = 60*60;
+            this.cs.TimeScale = 60*10;
             
             // Load Script
             // CaelumSharp.CaelumScript.Singleton.Initialise();
@@ -111,7 +111,7 @@ namespace Ogre.CaelumSharp_Demo
 
 
         protected override void OnDestory() {
-            base.OnDestory();
+          
         }
     }
 

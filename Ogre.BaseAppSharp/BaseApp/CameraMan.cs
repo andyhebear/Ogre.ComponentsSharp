@@ -48,7 +48,7 @@ namespace ogre.BaseAppSharp
             move.Normalise();
 
             move *= 100;
-            if (mFastMove) { move *= 6; } // With shift button pressed, move twice as fast.
+            if (mFastMove) { move *= 4; } // With shift button pressed, move twice as fast.
             if (move != Vector3.ZERO) { mCamera.Move(move * frameTime); }
         }
 

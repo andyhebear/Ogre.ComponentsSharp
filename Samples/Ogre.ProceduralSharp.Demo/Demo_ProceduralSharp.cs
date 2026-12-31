@@ -115,5 +115,8 @@ namespace Ogre.ProceduralSharp_Demo
             ent2.CastShadows = (castShadows);
         }
 
+        protected override void OnDestory() {
+            
+        }
     }
 }

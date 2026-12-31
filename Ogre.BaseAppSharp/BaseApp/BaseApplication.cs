@@ -8,7 +8,9 @@ namespace ogre.BaseAppSharp
     using ogre.SdkTrayUISharp.MogreBites;
 
     //class ShutdownException : Exception { }
-
+    /// <summary>
+    /// ogre基础应用程序基类
+    /// </summary>
     public abstract class BaseApplication : SdkTrayListener, IDisposable
     {
         public Root Root { get { return this.mRoot; } }
@@ -16,7 +18,7 @@ namespace ogre.BaseAppSharp
         public RenderWindow Window { get { return this.mWindow; } }
         public MoisManager Input { get { return this.mInput; } }
         //public MiyagiMgr MiyagiMgr { get { return this.mMiyagiMgr; } }
-        public Camera Camera { get { return this.mCam; } }
+        public Camera Camera { get { return this.mCamera; } }
         public Viewport Viewport { get { return this.mViewport; } }
 
         private const string PLUGINS_CFG = "plugins.cfg";
@@ -26,7 +28,7 @@ namespace ogre.BaseAppSharp
         protected SceneManager mSceneMgr;
         protected RenderWindow mWindow;
         protected MoisManager mInput;
-        protected Camera mCam;
+        protected Camera mCamera;
         protected Viewport mViewport;
         protected bool mIsShutDownRequested = false;
         private int mRenderMode = 0;
@@ -47,6 +49,7 @@ namespace ogre.BaseAppSharp
 #if !DEBUG
             catch (System.Runtime.InteropServices.SEHException e) {
                 Console.WriteLine(e);
+                LogManager.Singleton.LogMessage(LogMessageLevel.LML_CRITICAL, e.ToString());
 
                 System.Windows.Forms.MessageBox.Show(
                 "An Ogre error has occurred. Check the Ogre.log file for details", "Exception",
@@ -80,9 +83,10 @@ namespace ogre.BaseAppSharp
                 }
             }
         }
-        void createLogManager() {
-
-        }
+        /// <summary>
+        /// 构建日志
+        /// </summary>
+        protected virtual void CreateLogManager() { }
         void setupResources() {
             // Load resource paths from config file
             var cf = new ConfigFile();
@@ -98,10 +102,13 @@ namespace ogre.BaseAppSharp
             }
 
         }
+        /// <summary>
+        /// 创建合成器
+        /// </summary>
         protected virtual void CreateCompositor() {
         }
         private bool Setup() {
-            createLogManager();
+            CreateLogManager();
             this.mRoot = new Root(PLUGINS_CFG);
             //mOverlaySystem = new Mogre.OverlaySystem();
             setupResources();
@@ -159,9 +166,15 @@ namespace ogre.BaseAppSharp
             }
             return true;
         }
+        /// <summary>
+        /// 订阅事件
+        /// </summary>
         protected virtual void HookEvents() {
 
         }
+        /// <summary>
+        /// 取消订阅事件
+        /// </summary>
         protected virtual void UnHookEvents() {
 
         }
@@ -333,15 +346,15 @@ namespace ogre.BaseAppSharp
         }
 
         protected virtual void CreateCamera() {
-            this.mCam = this.mSceneMgr.CreateCamera("MainCamera");
-            this.mCam.NearClipDistance = 0.1f;
-            this.mCam.FarClipDistance = 1000f;
+            this.mCamera = this.mSceneMgr.CreateCamera("MainCamera");
+            this.mCamera.NearClipDistance = 0.1f;
+            this.mCamera.FarClipDistance = 1000f;
             //
             // Position it at 500 in Z direction
-            mCam.SetPosition(0, 0, 80);
+            mCamera.SetPosition(0, 0, 80);
             // Look back along -Z
-            mCam.LookAt(new Vector3(0f, 0f, -300f));
-            mCam.NearClipDistance = (0.5f);
+            mCamera.LookAt(new Vector3(0f, 0f, -300f));
+            mCamera.NearClipDistance = (0.5f);
 
             mSceneMgr.ShadowFarDistance = (100.0f);
             //#if OGRE_VERSION < ((2 << 16) | (0 << 8) | 0)
@@ -354,14 +367,14 @@ namespace ogre.BaseAppSharp
         }
 
         private void setCameraPosDefault() {
-            mCam.SetPosition(0, 50, -50);
-            mCam.LookAt(0, 0, 0);
+            mCamera.SetPosition(0, 50, -50);
+            mCamera.LookAt(0, 0, 0);
         }
 
         private void CreateViewports() {
-            this.mViewport = this.mWindow.AddViewport(this.mCam);
+            this.mViewport = this.mWindow.AddViewport(this.mCamera);
             this.mViewport.BackgroundColour = ColourValue.Black;
-            this.mCam.AspectRatio = (this.mViewport.ActualWidth / this.mViewport.ActualHeight);
+            this.mCamera.AspectRatio = (this.mViewport.ActualWidth / this.mViewport.ActualHeight);
 
         }
 
@@ -374,11 +387,17 @@ namespace ogre.BaseAppSharp
             ResourceGroupManager.Singleton.InitialiseAllResourceGroups();
         }
 
-        private void ReloadAllTextures() { TextureManager.Singleton.ReloadAll(); }
+        protected void ReloadAllTextures() { TextureManager.Singleton.ReloadAll(); }
 
-        private void ProcessInput() {
+        private void ProcessInput(FrameEvent evt) {
             this.mInput.Update();
-
+            this.HandleInput(evt);
+        }
+        /// <summary>
+        /// 处理按键鼠标
+        /// </summary>
+        /// <param name="evt"></param>
+        protected virtual void HandleInput(FrameEvent evt) {
             if(mInput.WasKeyPressed(MOIS.KeyCode.KC_F11)) { this.CycleTextureFilteringMode(); }
             if(mInput.WasKeyPressed(MOIS.KeyCode.KC_F12)) { this.CyclePolygonMode(); }
             if(mInput.WasKeyPressed(MOIS.KeyCode.KC_F5)) { this.ReloadAllTextures(); }
@@ -387,10 +406,8 @@ namespace ogre.BaseAppSharp
             if(mInput.WasKeyPressed(MOIS.KeyCode.KC_H)) { this.setCameraPosDefault(); }
             //
             if(mInput.WasKeyPressed(MOIS.KeyCode.KC_ESCAPE)) { this.Dispose(); }
-
         }
-
-        private void CycleTextureFilteringMode() {
+        protected void CycleTextureFilteringMode() {
             //MaterialManager.Singleton.SetDefaultTextureFiltering(TextureFilterOptions.TFO_NONE);
             string newVal;
             TextureFilterOptions tfo;
@@ -424,16 +441,16 @@ namespace ogre.BaseAppSharp
             this.mPanel.setParamValue(7, newVal);
         }
 
-        private void CyclePolygonMode() {
+        protected void CyclePolygonMode() {
             this.mRenderMode = (this.mRenderMode + 1) % 3;
             switch(mRenderMode) {
-                case 0: mCam.PolygonMode = PolygonMode.PM_SOLID; break;
-                case 1: mCam.PolygonMode = PolygonMode.PM_WIREFRAME; break;
-                case 2: mCam.PolygonMode = PolygonMode.PM_POINTS; break;
+                case 0: mCamera.PolygonMode = PolygonMode.PM_SOLID; break;
+                case 1: mCamera.PolygonMode = PolygonMode.PM_WIREFRAME; break;
+                case 2: mCamera.PolygonMode = PolygonMode.PM_POINTS; break;
             }
         }
 
-        private void TakeScreenshot() { mWindow.WriteContentsToTimestampedFile("screenshot", ".png"); }
+        protected void TakeScreenshot() { mWindow.WriteContentsToTimestampedFile("screenshot", ".png"); }
 
         public void AddFrameLstn(RootLstn listener) { listener.AddListener(this.mRoot); }
         public void RemoveFrameLstn(RootLstn listener) { listener.RemoveListener(this.mRoot); }
@@ -441,7 +458,7 @@ namespace ogre.BaseAppSharp
         private bool OnFrameRendering(FrameEvent evt) {
             if(this.mWindow.IsClosed || this.mIsShutDownRequested) { return false; }
             try {
-                this.ProcessInput();
+                this.ProcessInput(evt);
                 this.Update(evt);
                 this.mTrayMgr.frameRenderingQueued(evt);
 
@@ -453,7 +470,9 @@ namespace ogre.BaseAppSharp
                 return false;
             }
         }
-
+        /// <summary>
+        /// 关机退出
+        /// </summary>
         protected virtual void Shutdown() {
             try {
                 UnHookEvents();
@@ -506,13 +525,15 @@ namespace ogre.BaseAppSharp
             mRoot = null;
             LogManager.Singleton.LogMessage("[Shutdown] all done");
         }
-
-        protected virtual void OnDestory() {
-           
-        }
+        /// <summary>
+        /// 销毁资源
+        /// </summary>
+        protected abstract void OnDestory();
 
         #region IDisposable 成员
-
+        /// <summary>
+        /// 标记关机退出
+        /// </summary>
         public override void Dispose() {
             mIsShutDownRequested = true;
         }

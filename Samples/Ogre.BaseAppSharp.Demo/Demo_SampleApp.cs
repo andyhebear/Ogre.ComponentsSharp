@@ -76,6 +76,9 @@ namespace Ogre.BaseAppSharp_Demo
             ent2.CastShadows = (castShadows);
         }
 
+        protected override void OnDestory() {
+           
+        }
     }
 
 
